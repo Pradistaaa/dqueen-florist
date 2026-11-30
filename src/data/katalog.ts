@@ -52,7 +52,7 @@ export const katalog: Katalog[] = [
     file: "bunga-papan-biasa.pdf"
   },
   {
-    slug: "buket-bunga", nama: "Buket Bunga", hal: 66, upd: "18 Nov 2026", v: "20261118", harga: "Mulai Rp100.000",
+    slug: "buket-bunga", nama: "Buket Bunga", hal: 67, upd: "30 Nov 2026", v: "20261130", harga: "Mulai Rp100.000",
     desc: "Buket bunga segar, dari mawar sampai hortensia, cocok untuk anniversary dan ulang tahun. Gratis kartu ucapan.",
     file: "buket-bunga.pdf",
     batas: [{ setelah: 6, judul: "100rb" },
