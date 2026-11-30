@@ -47,7 +47,7 @@ export const katalog: Katalog[] = [
     file: "bunga-papan-akrilik.pdf"
   },
   {
-    slug: "bunga-papan-biasa", nama: "Bunga Papan Biasa", hal: 33, upd: "5 Okt 2026", v: "20261005", harga: "Mulai Rp500.000",
+    slug: "bunga-papan-biasa", nama: "Bunga Papan Biasa", hal: 5, upd: "30 Nov 2026", v: "20261130", harga: "Mulai Rp500.000",
     desc: "Papan bunga ucapan ukuran besar, mulai 200 x 130 cm, untuk selamat, ulang tahun, dan duka cita.",
     file: "bunga-papan-biasa.pdf"
   },
