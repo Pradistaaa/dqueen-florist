@@ -44,7 +44,7 @@ export const grupBaru: Grup[] = [
     kecil: true,
     items: [
       pdf("paket-bundling", "Paket Bundling", { hal: 5 }),
-      pdf("buket-duit-snack-box", "Buket Duit Snack Box", { hal: 20 }),
+      pdf("buket-duit-snack-box", "Buket Duit Snack Box", { hal: 17, upd: "30 Nov 2026", v: "20261130" }),
       pdf("bunga-vas", "Bunga Vas", { hal: 51 }),
       pdf("balon-mosaic", "Balon Mosaic", { hal: 15, upd: "28 Nov 2026", v: "20261128" }),
       pdf("new-born-gift", "New Born Gift", { hal: 30, upd: "28 Nov 2026", v: "20261128" }),
@@ -54,7 +54,7 @@ export const grupBaru: Grup[] = [
       pdf("bunga-papan-kertas", "Bunga Papan Kertas", { hal: 43 }),
       pdf("hari-raya", "Hari Raya", { hal: 54 }),
       pdf("bunga-papan-banner", "Bunga Papan Banner", { hal: 16 }),
-      pdf("papan-backdrop", "Papan Backdrop", { hal: 34 }),
+      pdf("papan-backdrop", "Papan Backdrop", { hal: 22, upd: "30 Nov 2026", v: "20261130" }),
       pdf("balon-gate", "Balon Gate", { hal: 8 }),
       pdf("kusudama", "Kusudama", { hal: 15 }),
       pdf("bunga-wedding", "Bunga Wedding", { hal: 32 }),
