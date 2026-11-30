@@ -46,7 +46,7 @@ export const grupBaru: Grup[] = [
       pdf("paket-bundling", "Paket Bundling", { hal: 5 }),
       pdf("buket-duit-snack-box", "Buket Duit Snack Box", { hal: 17, upd: "30 Nov 2026", v: "20261130" }),
       pdf("bunga-vas", "Bunga Vas", { hal: 51 }),
-      pdf("balon-mosaic", "Balon Mosaic", { hal: 15, upd: "28 Nov 2026", v: "20261128" }),
+      pdf("balon-mosaic", "Balon Mosaic", { hal: 15, upd: "30 Nov 2026", v: "20261130" }),
       pdf("new-born-gift", "New Born Gift", { hal: 30, upd: "28 Nov 2026", v: "20261128" }),
       pdf("rangkaian-anggrek", "Rangkaian Anggrek", { hal: 15 }),
       pdf("hampers-buah", "Hampers Buah", { hal: 35 }),
