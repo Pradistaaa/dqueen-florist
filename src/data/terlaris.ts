@@ -19,7 +19,7 @@ export const terlarisHarian: Katalog[] = [
     batas: [{ setelah: 24, judul: "Model " },]},
   { slug: "pita-kain-peresmian", nama: "Pita Kain Peresmian", hal: 18, upd: "20 Nov 2026", v: "20261120", harga: "Mulai Rp80.000",
     desc: "", file: "pita-kain-peresmian.pdf" },
-  { slug: "artificial", nama: "Artificial", hal: 69, upd: "20 Nov 2026", v: "20261120", harga: "Mulai Rp130.000",
+  { slug: "artificial", nama: "Artificial", hal: 70, upd: "30 Nov 2026", v: "20261130", harga: "Mulai Rp130.000",
     desc: "", file: "artificial.pdf",
      batas: [{ setelah: 40, judul: "Model " }, 
              { setelah: 54, judul: "Model B" },]},
