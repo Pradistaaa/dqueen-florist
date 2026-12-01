@@ -15,6 +15,7 @@ export type Item = {
   desc: string;
   file: string;
   tautan?: string; // kalau diisi, kartu menuju link ini (mis. "#hari-raya")
+  batas?: { setelah: number; judul: string }[];
 };
 
 export type Grup = { id: string; judul: string; kecil?: boolean; dua?: boolean; items: Item[] };
@@ -35,7 +36,7 @@ export const grupBaru: Grup[] = [
     items: [
       pdf("papan-balon", "Papan Balon", { hal: 24, upd: "30 Nov 2026", v: "20261130" }),
       pdf("graduation", "Graduation", { hal: 25 }),
-      pdf("bunga-papan-unik", "Bunga Papan Unik", { hal: 15, upd: "27 Nov 2026", v: "20261127" }),
+      pdf("bunga-papan-unik", "Bunga Papan Unik", { hal: 15, upd: "1 Des 2026", v: "20261201" }),
     ],
   },
   {
@@ -54,10 +55,20 @@ export const grupBaru: Grup[] = [
       pdf("bunga-papan-kertas", "Bunga Papan Kertas", { hal: 43 }),
       pdf("hari-raya", "Hari Raya", { hal: 54 }),
       pdf("bunga-papan-banner", "Bunga Papan Banner", { hal: 16 }),
-      pdf("papan-backdrop", "Papan Backdrop", { hal: 22, upd: "30 Nov 2026", v: "20261130" }),
+      pdf("papan-backdrop", "Papan Backdrop", { hal: 22, upd: "1 Des 2026", v: "20261201" }),
       pdf("balon-gate", "Balon Gate", { hal: 8 }),
       pdf("kusudama", "Kusudama", { hal: 15 }),
-      pdf("bunga-wedding", "Bunga Wedding", { hal: 32 }),
+      pdf("bunga-wedding", "Bunga Wedding", {
+        hal: 14,
+        upd: "1 Des 2026",
+        v: "20261201",
+        batas: [
+          { setelah: 4, judul: "Bunga Spion & Handle Pintu" },
+          { setelah: 5, judul: "Corsage & Bunga Pengantin" },
+          { setelah: 9, judul: "Bunga & Balon Foil" },
+          { setelah: 13, judul: "Bunga Papan Wedding" },
+        ],
+      }),
       pdf("rupa-rupa", "Rupa-Rupa", { hal: 35 }),
     ],
   },
