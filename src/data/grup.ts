@@ -63,7 +63,7 @@ export const grupBaru: Grup[] = [
         upd: "1 Des 2026",
         v: "20261201",
         batas: [
-          { setelah: 4, judul: "Bunga Spion & Handle Pintu" },
+          { setelah: 3, judul: "Bunga Spion & Handle Pintu" },
           { setelah: 5, judul: "Corsage & Bunga Pengantin" },
           { setelah: 9, judul: "Bunga & Balon Foil" },
           { setelah: 13, judul: "Bunga Papan Wedding" },
