@@ -14,7 +14,7 @@ export const terlarisHarian: Katalog[] = [
     desc: "", file: "simbolis.pdf",
     batas: [{ setelah: 6, judul: "Model " }, 
             { setelah: 14, judul: "Model B" },]},
-  { slug: "pita-motor", nama: "Pita Motor", hal: 29, upd: "19 Nov 2026", v: "20261119", harga: "Mulai Rp35.000",
+  { slug: "pita-motor", nama: "Pita Motor / Mobil", hal: 29, upd: "19 Nov 2026", v: "20261119", harga: "Mulai Rp35.000",
     desc: "", file: "pita-motor.pdf",
     batas: [{ setelah: 24, judul: "Model " },]},
   { slug: "pita-kain-peresmian", nama: "Pita Kain Peresmian", hal: 21, upd: "2 Des 2026", v: "20261202", harga: "Mulai Rp80.000",
