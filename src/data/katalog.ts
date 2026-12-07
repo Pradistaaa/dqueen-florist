@@ -29,7 +29,7 @@ export const katalog: Katalog[] = [
     file: "bunga-box.pdf"
   },
   {
-    slug: "pita-peresmian", nama: "Pita Peresmian", hal: 85, upd: "3 Des 2026", v: "20261203", harga: "Mulai Rp60.000",
+    slug: "pita-peresmian", nama: "Pita Peresmian", hal: 85, upd: "7 Des 2026", v: "20261207", harga: "Mulai Rp60.000",
     desc: "Pompom dan jambul untuk gunting pita peresmian, lengkap dengan pita hias, gunting, dan tali satin. Diameter dan warna bisa custom.",
     file: "pita-peresmian.pdf",
     batas: [{ setelah: 14, judul: "Model B" },
