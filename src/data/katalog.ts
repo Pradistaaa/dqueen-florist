@@ -29,7 +29,7 @@ export const katalog: Katalog[] = [
     file: "bunga-box.pdf"
   },
   {
-    slug: "pita-peresmian", nama: "Pita Peresmian", hal: 85, upd: "7 Des 2026", v: "20261207", harga: "Mulai Rp60.000",
+    slug: "pita-peresmian", nama: "Pita Peresmian", hal: 85, upd: "8 Des 2026", v: "20261208", harga: "Mulai Rp60.000",
     desc: "Pompom dan jambul untuk gunting pita peresmian, lengkap dengan pita hias, gunting, dan tali satin. Diameter dan warna bisa custom.",
     file: "pita-peresmian.pdf",
     batas: [{ setelah: 14, judul: "Model B" },
@@ -42,14 +42,15 @@ export const katalog: Katalog[] = [
     { setelah: 75, judul: "Model B" },]
   },
   {
-    slug: "bunga-papan-akrilik", nama: "Bunga Papan Akrilik", hal: 29, upd: "1 Des 2026", v: "20261201", harga: "Mulai Rp550.000",
+    slug: "bunga-papan-akrilik", nama: "Bunga Papan Akrilik", hal: 30, upd: "8 Des 2026", v: "20261208", harga: "Mulai Rp550.000",
     desc: "Papan bunga akrilik dan PVC dengan bunga artificial dan kaki kayu natural, tinggi total sekitar 1,3 m. Bunga bisa custom.",
     file: "bunga-papan-akrilik.pdf",
     batas: [{ setelah: 5, judul: "750rb" },
     { setelah: 14, judul: "850rb" },
     { setelah: 20, judul: "890rb" },
-    { setelah: 22, judul: "990rb" },
-    { setelah: 27, judul: "1,49jt" }]
+    { setelah: 23, judul: "990rb" },
+    { setelah: 28, judul: "1,49jt" },
+    { setelah: 29, judul: "1,79jt" }]
   },
   {
     slug: "bunga-papan-biasa", nama: "Bunga Papan Biasa", hal: 7, upd: "5 Des 2026", v: "20261205", harga: "Mulai Rp500.000",
