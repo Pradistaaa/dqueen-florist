@@ -34,7 +34,7 @@ export const grupBaru: Grup[] = [
     id: "pilihan",
     judul: "Produk Pilihan Kami",
     items: [
-      pdf("papan-balon", "Papan Balon", { hal: 24, upd: "30 Nov 2026", v: "20261130" }),
+      pdf("papan-balon", "Papan Balon", { hal: 24, upd: "8 Des 2026", v: "20261208" }),
       pdf("graduation", "Graduation", { hal: 25 }),
       pdf("bunga-papan-unik", "Bunga Papan Unik", { hal: 15, upd: "1 Des 2026", v: "20261201" }),
     ],
