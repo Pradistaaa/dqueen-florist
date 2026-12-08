@@ -45,12 +45,14 @@ export const katalog: Katalog[] = [
     slug: "bunga-papan-akrilik", nama: "Bunga Papan Akrilik", hal: 30, upd: "8 Des 2026", v: "20261208", harga: "Mulai Rp550.000",
     desc: "Papan bunga akrilik dan PVC dengan bunga artificial dan kaki kayu natural, tinggi total sekitar 1,3 m. Bunga bisa custom.",
     file: "bunga-papan-akrilik.pdf",
-    batas: [{ setelah: 5, judul: "750rb" },
+    batas: [{ setelah: 1, judul: "550rb – 690rb" },
+    { setelah: 5, judul: "750rb" },
+    { setelah: 13, judul: "790rb" },
     { setelah: 14, judul: "850rb" },
     { setelah: 20, judul: "890rb" },
     { setelah: 23, judul: "990rb" },
-    { setelah: 28, judul: "1,49jt" },
-    { setelah: 29, judul: "1,79jt" }]
+    { setelah: 27, judul: "1,49jt" },
+    { setelah: 28, judul: "Model Khusus (990rb & 1,79jt)" }]
   },
   {
     slug: "bunga-papan-biasa", nama: "Bunga Papan Biasa", hal: 7, upd: "5 Des 2026", v: "20261205", harga: "Mulai Rp500.000",
