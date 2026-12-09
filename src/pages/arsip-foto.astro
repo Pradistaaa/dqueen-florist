@@ -1,0 +1,234 @@
+---
+import { arsipPitaMobil } from "../data/arsipFoto";
+---
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arsip Foto Katalog Lama – dQueen Florist</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <style is:global>
+    :root { --bg:#0d0c0b; --bg2:#171513; --gold:#c9a24b; --gold2:#ecd592; --ink:#f3eee4; --mut:#a89f8f; --line:#2f2a22; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--ink); font-family:"Jost",system-ui,sans-serif; min-height:100vh; }
+    body.lock { overflow:hidden; }
+
+    .bar {
+      position:sticky; top:0; z-index:10;
+      display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      padding:12px clamp(14px,3vw,32px);
+      background:rgba(13,12,11,.95); backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--line);
+    }
+    .title-wrap h1 { font-family:"Cormorant Garamond",Georgia,serif; font-size:1.55rem; color:var(--gold2); }
+    .title-wrap p { font-size:.86rem; color:var(--mut); margin-top:2px; }
+
+    .controls { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+    .search {
+      background:var(--bg2); color:var(--ink); border:1px solid var(--line);
+      border-radius:999px; padding:8px 14px; font-size:.9rem; min-width:220px; outline:none;
+    }
+    .search:focus { border-color:var(--gold); }
+    .btn {
+      background:var(--gold); color:#16120a; border:none; border-radius:999px;
+      padding:9px 16px; font-weight:600; font-size:.88rem; cursor:pointer; text-decoration:none;
+      display:inline-flex; align-items:center; gap:6px;
+    }
+    .btn:hover { background:var(--gold2); }
+    .btn:disabled { opacity:.6; cursor:wait; }
+    .btn-outline {
+      background:transparent; color:var(--gold2); border:1px solid var(--gold);
+    }
+    .btn-outline:hover { background:rgba(201,162,75,.14); }
+
+    .grid {
+      max-width:1320px; margin:0 auto;
+      display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr));
+      gap:16px; padding:20px clamp(14px,3vw,32px) 80px;
+    }
+    .card {
+      background:var(--bg2); border:1px solid var(--line); border-radius:10px;
+      overflow:hidden; display:flex; flex-direction:column; transition:border-color .2s;
+    }
+    .card:hover { border-color:var(--gold); }
+    .card.hidden { display:none; }
+
+    .thumb-btn {
+      position:relative; width:100%; aspect-ratio:1/1; background:#090807;
+      border:none; padding:0; cursor:pointer; overflow:hidden; display:block;
+    }
+    .thumb-btn img {
+      width:100%; height:100%; object-fit:contain; display:block;
+    }
+    .badge {
+      position:absolute; left:8px; top:8px;
+      background:rgba(13,12,11,.85); color:var(--gold2);
+      border:1px solid var(--line); border-radius:999px;
+      font-size:.75rem; font-weight:600; padding:2px 9px;
+    }
+    .price-badge {
+      position:absolute; right:8px; bottom:8px;
+      background:rgba(201,162,75,.92); color:#16120a;
+      border-radius:6px; font-size:.75rem; font-weight:700; padding:2px 8px;
+    }
+
+    .card-foot {
+      padding:10px 12px; display:flex; flex-direction:column; gap:8px; flex:1; justify-content:space-between;
+    }
+    .ket { font-size:.8rem; color:var(--mut); line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+    .dl-link { width:100%; justify-content:center; padding:7px 12px; font-size:.82rem; }
+
+    /* Lightbox */
+    .lb {
+      position:fixed; inset:0; z-index:50; display:none; flex-direction:column;
+      background:rgba(8,7,6,.96); padding:14px;
+    }
+    .lb.open { display:flex; }
+    .lb-top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-bottom:10px; }
+    .lb-title { color:var(--gold2); font-weight:600; font-size:.95rem; }
+    .lb-main { flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative; }
+    .lb-main img { max-width:100%; max-height:100%; object-fit:contain; border-radius:8px; }
+    .lb-nav {
+      position:absolute; top:50%; transform:translateY(-50%);
+      width:44px; height:44px; border-radius:50%; border:1px solid var(--gold);
+      background:rgba(13,12,11,.8); color:var(--gold2); font-size:1.3rem; cursor:pointer;
+    }
+    .lb-prev { left:10px; }
+    .lb-next { right:10px; }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <div class="title-wrap">
+      <h1>Arsip Foto Katalog Lama — Pita Motor / Mobil</h1>
+      <p>{arsipPitaMobil.length} foto • Halaman khusus internal (tidak tampil di beranda)</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" class="search" type="search" placeholder="Cari halaman, harga, atau ket..." />
+      <button id="btnZip" class="btn" type="button">⬇ Download Semua (ZIP)</button>
+    </div>
+  </header>
+
+  <main class="grid" id="gallery">
+    {arsipPitaMobil.map((item, idx) => (
+      <article
+        class="card"
+        data-idx={idx}
+        data-search={`hal ${item.slide} ${item.price} ${item.ket}`.toLowerCase()}
+      >
+        <button class="thumb-btn" type="button" data-open={idx} aria-label={`Lihat foto halaman ${item.slide}`}>
+          <img src={item.src} alt={`Katalog lama halaman ${item.slide}`} loading="lazy" />
+          <span class="badge">Hal. {item.slide}</span>
+          {item.price && <span class="price-badge">{item.price}</span>}
+        </button>
+        <div class="card-foot">
+          <p class="ket">{item.ket || `Slide ${item.slide}`}</p>
+          <a class="btn btn-outline dl-link" href={item.src} download={item.file}>
+            ⬇ Download Foto
+          </a>
+        </div>
+      </article>
+    ))}
+  </main>
+
+  <div class="lb" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-top">
+      <span class="lb-title" id="lbTitle">Foto</span>
+      <div class="controls">
+        <a id="lbDownload" class="btn" href="#" download>⬇ Download Foto</a>
+        <button id="lbClose" class="btn btn-outline" type="button">Tutup ✕</button>
+      </div>
+    </div>
+    <div class="lb-main">
+      <button id="lbPrev" class="lb-nav lb-prev" type="button" aria-label="Sebelumnya">‹</button>
+      <img id="lbImg" src="" alt="Preview foto" />
+      <button id="lbNext" class="lb-nav lb-next" type="button" aria-label="Berikutnya">›</button>
+    </div>
+  </div>
+
+  <script is:inline define:vars={{ items: arsipPitaMobil }}>
+    const searchBox = document.getElementById("searchBox");
+    const cards = Array.from(document.querySelectorAll(".card"));
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lbImg");
+    const lbTitle = document.getElementById("lbTitle");
+    const lbDownload = document.getElementById("lbDownload");
+    let currentIdx = 0;
+
+    searchBox.addEventListener("input", () => {
+      const q = searchBox.value.trim().toLowerCase();
+      cards.forEach((c) => {
+        c.classList.toggle("hidden", q !== "" && !c.dataset.search.includes(q));
+      });
+    });
+
+    function openLb(idx) {
+      currentIdx = (idx + items.length) % items.length;
+      const item = items[currentIdx];
+      lbImg.src = item.src;
+      lbTitle.textContent = `Hal. ${item.slide}${item.price ? " • " + item.price : ""} (${item.file})`;
+      lbDownload.href = item.src;
+      lbDownload.download = item.file;
+      lb.classList.add("open");
+      document.body.classList.add("lock");
+    }
+
+    function closeLb() {
+      lb.classList.remove("open");
+      document.body.classList.remove("lock");
+    }
+
+    document.querySelectorAll("[data-open]").forEach((btn) => {
+      btn.addEventListener("click", () => openLb(Number(btn.dataset.open)));
+    });
+    document.getElementById("lbClose").addEventListener("click", closeLb);
+    document.getElementById("lbPrev").addEventListener("click", () => openLb(currentIdx - 1));
+    document.getElementById("lbNext").addEventListener("click", () => openLb(currentIdx + 1));
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") closeLb();
+      if (e.key === "ArrowLeft") openLb(currentIdx - 1);
+      if (e.key === "ArrowRight") openLb(currentIdx + 1);
+    });
+
+    const btnZip = document.getElementById("btnZip");
+    btnZip.addEventListener("click", async () => {
+      if (typeof JSZip === "undefined") {
+        alert("Library ZIP belum termuat, silakan download per foto.");
+        return;
+      }
+      btnZip.disabled = true;
+      const origText = btnZip.textContent;
+      try {
+        const zip = new JSZip();
+        const folder = zip.folder("arsip-foto-pita-motor-mobil");
+        for (let i = 0; i < items.length; i++) {
+          btnZip.textContent = `Menyiapkan ZIP (${i + 1}/${items.length})...`;
+          const res = await fetch(items[i].src);
+          const blob = await res.blob();
+          folder.file(items[i].file, blob);
+        }
+        btnZip.textContent = "Membuat file ZIP...";
+        const content = await zip.generateAsync({ type: "blob" });
+        const url = URL.createObjectURL(content);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "arsip-foto-pita-motor-mobil.zip";
+        a.click();
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        alert("Gagal membuat ZIP: " + err.message);
+      } finally {
+        btnZip.disabled = false;
+        btnZip.textContent = origText;
+      }
+    });
+  </script>
+</body>
+</html>
