@@ -24,7 +24,7 @@ export type Katalog = {
 
 export const katalog: Katalog[] = [
   {
-    slug: "bunga-box", nama: "Bunga Box", hal: 77, upd: "5 Nov 2026", v: "20261105", harga: "Mulai Rp150.000",
+    slug: "bunga-box", nama: "Bunga Box", hal: 77, upd: "10 Des 2026", v: "20261210", harga: "Mulai Rp150.000",
     desc: "Rangkaian bunga segar dalam box, tinggi sekitar 40–50 cm. Warna bisa custom, gratis kartu ucapan.",
     file: "bunga-box.pdf"
   },
