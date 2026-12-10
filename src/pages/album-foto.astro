@@ -1,5 +1,5 @@
 ---
-import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
+import { albumGroups } from "../data/albumFoto";
 ---
 <!doctype html>
 <html lang="id">
@@ -52,10 +52,10 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
     .btn-red-outline { background:transparent; color:#fca5a5; border:1px solid rgba(220,38,38,.55); }
     .btn-red-outline:hover { background:var(--redBg); }
 
-    .tabs { display:flex; gap:8px; flex-wrap:wrap; }
+    .tabs { display:flex; gap:7px; flex-wrap:wrap; }
     .tab {
       background:var(--bg2); color:var(--mut); border:1px solid var(--line);
-      border-radius:999px; padding:6px 14px; font-size:.86rem; font-weight:600; cursor:pointer;
+      border-radius:999px; padding:6px 13px; font-size:.83rem; font-weight:600; cursor:pointer;
     }
     .tab.active { background:var(--gold); color:#16120a; border-color:var(--gold); }
 
@@ -99,7 +99,6 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
     .card-foot {
       padding:10px 12px; display:flex; flex-direction:column; gap:8px; flex:1; justify-content:space-between;
     }
-    .kat { font-size:.73rem; color:var(--gold); font-weight:600; text-transform:uppercase; letter-spacing:.3px; }
     .ket { font-size:.79rem; color:var(--mut); line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
     .card-btns { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
     .card-btns .btn { justify-content:center; padding:6px 8px; font-size:.78rem; }
@@ -134,7 +133,7 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
     <div class="bar-row">
       <div class="title-wrap">
         <h1>Album Foto Katalog — Pilih, Tandai Hapus &amp; Download</h1>
-        <p id="subInfo">Pilih katalog, tandai foto yang tidak cocok untuk dihapus, lalu kirim daftarnya ke WA.</p>
+        <p>Pilih katalog, tandai foto yang tidak cocok untuk dihapus, lalu kirim daftarnya ke WA.</p>
       </div>
       <div class="controls">
         <button id="btnCopyDeleted" class="btn btn-red" type="button">📤 Copy Daftar Hapus ke WA (0)</button>
@@ -144,17 +143,17 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
 
     <div class="bar-row">
       <div class="tabs" id="catalogTabs">
-        <button class="tab active" data-catkey="buket" type="button">💐 Handbouquet / Buket Bunga ({albumBuketBunga.length})</button>
-        <button class="tab" data-catkey="pita" type="button">🎀 Pita Motor / Mobil ({albumPitaMobilSekarang.length})</button>
+        {albumGroups.map((g, idx) => (
+          <button class={`tab ${idx === 0 ? 'active' : ''}`} data-slug={g.slug} type="button">
+            {g.name} ({g.items.length})
+          </button>
+        ))}
       </div>
       <div class="controls">
         <select id="markFilter" class="sel">
           <option value="all">Semua Foto</option>
           <option value="keep">Yang Dipertahankan</option>
           <option value="deleted">Yang Ditandai Hapus</option>
-        </select>
-        <select id="katFilter" class="sel">
-          <option value="">Semua Kategori</option>
         </select>
         <input id="searchBox" class="search" type="search" placeholder="Cari halaman, harga, ket..." />
       </div>
@@ -181,20 +180,14 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
 
   <div id="toast" class="toast hidden"></div>
 
-  <script is:inline define:vars={{ pitaItems: albumPitaMobilSekarang, buketItems: albumBuketBunga }}>
-    const STORAGE_KEY = 'dqueen_album_deleted_v1';
-    const CATALOGS = {
-      buket: { name: 'Buket Bunga (Handbouquet)', items: buketItems },
-      pita: { name: 'Pita Motor / Mobil', items: pitaItems },
-    };
+  <script is:inline define:vars={{ groups: albumGroups }}>
+    const STORAGE_KEY = 'dqueen_album_deleted_v2';
+    const GROUP_MAP = Object.fromEntries(groups.map((g) => [g.slug, g]));
 
-    let activeKey = 'buket';
+    let activeSlug = groups[0]?.slug || '';
     let deletedMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-    if (!deletedMap.buket) deletedMap.buket = [];
-    if (!deletedMap.pita) deletedMap.pita = [];
 
     const galleryEl = document.getElementById('gallery');
-    const katFilter = document.getElementById('katFilter');
     const markFilter = document.getElementById('markFilter');
     const searchBox = document.getElementById('searchBox');
     const btnCopyDeleted = document.getElementById('btnCopyDeleted');
@@ -220,45 +213,36 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
     }
 
     function isMarked(slideNum) {
-      return (deletedMap[activeKey] || []).includes(slideNum);
+      return (deletedMap[activeSlug] || []).includes(slideNum);
     }
 
     function toggleMark(slideNum) {
-      const list = deletedMap[activeKey] || [];
+      const list = deletedMap[activeSlug] || [];
       const idx = list.indexOf(slideNum);
       if (idx === -1) list.push(slideNum);
       else list.splice(idx, 1);
       list.sort((a, b) => a - b);
-      deletedMap[activeKey] = list;
+      deletedMap[activeSlug] = list;
       saveMarks();
       renderGallery();
       if (lb.classList.contains('open')) syncLbMark();
     }
 
     function updateDeleteCounter() {
-      const count = (deletedMap[activeKey] || []).length;
+      const count = (deletedMap[activeSlug] || []).length;
       btnCopyDeleted.textContent = `📤 Copy Daftar Hapus ke WA (${count})`;
     }
 
-    function populateKategori() {
-      const items = CATALOGS[activeKey].items;
-      const kats = Array.from(new Set(items.map((x) => x.kategori)));
-      katFilter.innerHTML = `<option value="">Semua Kategori (${items.length})</option>` +
-        kats.map((k) => `<option value="${k}">${k}</option>`).join('');
-    }
-
     function renderGallery() {
-      const items = CATALOGS[activeKey].items;
+      const items = GROUP_MAP[activeSlug]?.items || [];
       const q = searchBox.value.trim().toLowerCase();
-      const kat = katFilter.value;
       const mf = markFilter.value;
 
       galleryEl.innerHTML = items.map((item, idx) => {
         const marked = isMarked(item.slide);
-        const matchKat = !kat || item.kategori === kat;
-        const matchQ = !q || `hal ${item.slide} ${item.kategori} ${item.price} ${item.ket}`.toLowerCase().includes(q);
+        const matchQ = !q || `hal ${item.slide} ${item.price} ${item.ket}`.toLowerCase().includes(q);
         const matchMark = mf === 'all' || (mf === 'deleted' && marked) || (mf === 'keep' && !marked);
-        const hiddenCls = (matchKat && matchQ && matchMark) ? '' : 'hidden';
+        const hiddenCls = (matchQ && matchMark) ? '' : 'hidden';
 
         return `
           <article class="card ${marked ? 'marked' : ''} ${hiddenCls}" data-idx="${idx}">
@@ -269,10 +253,7 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
               ${item.price ? `<span class="price-badge">${item.price}</span>` : ''}
             </button>
             <div class="card-foot">
-              <div>
-                <div class="kat">${item.kategori}</div>
-                <p class="ket">${item.ket || `Slide ${item.slide}`}</p>
-              </div>
+              <p class="ket">${item.ket || `Slide ${item.slide}`}</p>
               <div class="card-btns">
                 <a class="btn btn-outline" href="${item.src}" download="${item.file}">⬇ Download</a>
                 <button class="btn ${marked ? 'btn-red' : 'btn-red-outline'}" type="button" data-mark="${item.slide}">
@@ -293,18 +274,18 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
     }
 
     function syncLbMark() {
-      const item = CATALOGS[activeKey].items[currentIdx];
+      const item = GROUP_MAP[activeSlug].items[currentIdx];
       const marked = isMarked(item.slide);
       lbMark.textContent = marked ? '↩ Batal Hapus' : '🗑 Tandai Hapus';
       lbMark.className = `btn ${marked ? 'btn-red' : 'btn-red-outline'}`;
     }
 
     function openLb(idx) {
-      const items = CATALOGS[activeKey].items;
+      const items = GROUP_MAP[activeSlug].items;
       currentIdx = (idx + items.length) % items.length;
       const item = items[currentIdx];
       lbImg.src = item.src;
-      lbTitle.textContent = `Hal. ${item.slide} (${item.kategori})${item.price ? ' • ' + item.price : ''}`;
+      lbTitle.textContent = `${GROUP_MAP[activeSlug].name} — Hal. ${item.slide}${item.price ? ' • ' + item.price : ''}`;
       lbDownload.href = item.src;
       lbDownload.download = item.file;
       syncLbMark();
@@ -318,7 +299,7 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
     }
 
     lbMark.addEventListener('click', () => {
-      const item = CATALOGS[activeKey].items[currentIdx];
+      const item = GROUP_MAP[activeSlug].items[currentIdx];
       toggleMark(item.slide);
     });
     document.getElementById('lbClose').addEventListener('click', closeLb);
@@ -333,26 +314,24 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
 
     document.querySelectorAll('#catalogTabs .tab').forEach((btn) => {
       btn.addEventListener('click', () => {
-        activeKey = btn.dataset.catkey;
+        activeSlug = btn.dataset.slug;
         document.querySelectorAll('#catalogTabs .tab').forEach((b) => b.classList.toggle('active', b === btn));
-        populateKategori();
         updateDeleteCounter();
         renderGallery();
       });
     });
 
-    katFilter.addEventListener('change', renderGallery);
     markFilter.addEventListener('change', renderGallery);
     searchBox.addEventListener('input', renderGallery);
 
     btnCopyDeleted.addEventListener('click', () => {
-      const list = deletedMap[activeKey] || [];
+      const list = deletedMap[activeSlug] || [];
       if (list.length === 0) {
         showToast('Belum ada foto yang ditandai hapus.');
         return;
       }
       const msg = [
-        `*DAFTAR FOTO DIHAPUS — ${CATALOGS[activeKey].name}*`,
+        `*DAFTAR FOTO DIHAPUS — ${GROUP_MAP[activeSlug].name}*`,
         `Total dihapus: ${list.length} foto`,
         `Halaman: ${list.join(', ')}`
       ].join('\n');
@@ -365,12 +344,12 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
         alert('Library ZIP belum termuat, silakan download per foto.');
         return;
       }
-      const items = CATALOGS[activeKey].items.filter((x) => !isMarked(x.slide));
+      const items = (GROUP_MAP[activeSlug]?.items || []).filter((x) => !isMarked(x.slide));
       btnZip.disabled = true;
       const orig = btnZip.textContent;
       try {
         const zip = new JSZip();
-        const folder = zip.folder(`album-${activeKey}`);
+        const folder = zip.folder(`album-${activeSlug}`);
         for (let i = 0; i < items.length; i++) {
           btnZip.textContent = `Menyiapkan ZIP (${i + 1}/${items.length})...`;
           const res = await fetch(items[i].src);
@@ -382,7 +361,7 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
         const url = URL.createObjectURL(content);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `album-${activeKey}.zip`;
+        a.download = `album-${activeSlug}.zip`;
         a.click();
         URL.revokeObjectURL(url);
       } catch (err) {
@@ -393,7 +372,6 @@ import { albumPitaMobilSekarang, albumBuketBunga } from "../data/albumFoto";
       }
     });
 
-    populateKategori();
     updateDeleteCounter();
     renderGallery();
   </script>
