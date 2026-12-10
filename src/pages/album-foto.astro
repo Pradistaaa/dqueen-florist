@@ -16,7 +16,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
   <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
   <style is:global>
-    :root { --bg:#0d0c0b; --bg2:#171513; --gold:#c9a24b; --gold2:#ecd592; --ink:#f3eee4; --mut:#9e9587; --line:#2a251e; --red:#dc2626; }
+    :root { --bg:#0d0c0b; --bg2:#171513; --gold:#c9a24b; --gold2:#ecd592; --ink:#f3eee4; --mut:#9e9587; --line:#2a251e; --red:#dc2626; --amber:#d97706; }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { background:var(--bg); color:var(--ink); font-family:"Jost",system-ui,sans-serif; min-height:100vh; }
     body.lock { overflow:hidden; }
@@ -50,9 +50,14 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
     .btn:disabled { opacity:.6; cursor:wait; }
     .btn-ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
     .btn-ghost:hover { border-color:var(--gold); color:var(--gold2); }
+
     .btn-del { background:transparent; color:#f87171; border:1px solid rgba(220,38,38,.45); }
     .btn-del:hover { background:rgba(220,38,38,.14); }
     .btn-del.active { background:var(--red); color:#fff; border-color:var(--red); }
+
+    .btn-rep { background:transparent; color:#fbbf24; border:1px solid rgba(217,119,6,.5); }
+    .btn-rep:hover { background:rgba(217,119,6,.15); }
+    .btn-rep.active { background:var(--amber); color:#16120a; border-color:var(--amber); }
 
     .tabs {
       display:flex; gap:8px; overflow-x:auto; padding-bottom:2px;
@@ -68,7 +73,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
 
     .grid {
       max-width:1280px; margin:0 auto;
-      display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr));
+      display:grid; grid-template-columns:repeat(auto-fill, minmax(215px, 1fr));
       gap:14px; padding:18px clamp(14px,3vw,28px) 70px;
     }
     .card {
@@ -76,8 +81,10 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       overflow:hidden; display:flex; flex-direction:column; transition:border-color .15s;
     }
     .card:hover { border-color:var(--gold); }
-    .card.marked { border-color:var(--red); }
-    .card.marked img { opacity:.35; }
+    .card.is-del { border-color:var(--red); }
+    .card.is-del img { opacity:.35; }
+    .card.is-rep { border-color:var(--amber); }
+    .card.is-rep img { opacity:.55; }
     .card.hidden { display:none; }
 
     .thumb {
@@ -87,28 +94,34 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
     .thumb img { width:100%; height:100%; object-fit:contain; display:block; transition:opacity .15s; }
     .hal {
       position:absolute; left:8px; top:8px;
-      background:rgba(13,12,11,.82); color:var(--gold2);
+      background:rgba(13,12,11,.85); color:var(--gold2);
       border-radius:6px; font-size:.74rem; font-weight:600; padding:2px 8px;
     }
-    .del-tag {
-      position:absolute; inset:0; display:none; place-items:center; pointer-events:none;
-      color:#fecaca; font-weight:700; font-size:.9rem; letter-spacing:.5px;
-      text-shadow:0 2px 6px rgba(0,0,0,.9);
+    .price {
+      position:absolute; right:8px; bottom:8px;
+      background:rgba(201,162,75,.94); color:#16120a;
+      border-radius:6px; font-size:.76rem; font-weight:700; padding:2px 8px;
     }
-    .card.marked .del-tag { display:grid; }
+    .stamp {
+      position:absolute; inset:0; display:none; place-items:center; pointer-events:none;
+      font-weight:700; font-size:.92rem; letter-spacing:.6px;
+      text-shadow:0 2px 6px rgba(0,0,0,.95);
+    }
+    .card.is-del .stamp { display:grid; color:#fecaca; }
+    .card.is-rep .stamp { display:grid; color:#fde68a; }
 
     .foot {
-      padding:9px; display:grid; grid-template-columns:1fr 1fr; gap:6px;
+      padding:9px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:5px;
       border-top:1px solid var(--line);
     }
-    .foot .btn { padding:6px 8px; font-size:.78rem; }
+    .foot .btn { padding:6px 4px; font-size:.75rem; }
 
     .lb {
       position:fixed; inset:0; z-index:50; display:none; flex-direction:column;
       background:rgba(8,7,6,.96); padding:14px;
     }
     .lb.open { display:flex; }
-    .lb-top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-bottom:10px; }
+    .lb-top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-bottom:10px; flex-wrap:wrap; }
     .lb-title { color:var(--gold2); font-weight:600; font-size:.95rem; }
     .lb-main { flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative; }
     .lb-main img { max-width:100%; max-height:100%; object-fit:contain; border-radius:8px; }
@@ -132,7 +145,8 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
         <select id="markFilter" class="sel" aria-label="Filter foto">
           <option value="all">Semua</option>
           <option value="keep">Aktif</option>
-          <option value="deleted">Dihapus (0)</option>
+          <option value="deleted">Hapus (0)</option>
+          <option value="replace">Ganti (0)</option>
         </select>
         <button id="btnZip" class="btn" type="button">Download ZIP</button>
       </div>
@@ -153,7 +167,8 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
     <div class="lb-top">
       <span class="lb-title" id="lbTitle">Foto</span>
       <div class="actions">
-        <button id="lbMark" class="btn btn-del" type="button">Hapus</button>
+        <button id="lbDel" class="btn btn-del" type="button">Hapus</button>
+        <button id="lbRep" class="btn btn-rep" type="button">Ganti</button>
         <a id="lbDownload" class="btn" href="#" download>Download</a>
         <button id="lbClose" class="btn btn-ghost" type="button">Tutup</button>
       </div>
@@ -166,11 +181,12 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
   </div>
 
   <script is:inline define:vars={{ groups: albumGroups, SUPABASE_URL, SUPABASE_KEY }}>
-    const STORAGE_KEY = 'dqueen_album_deleted_v2';
+    // Encoding di deleted_slides (integer[]): positif = Hapus (+slide), negatif = Ganti (-slide)
+    const STORAGE_KEY = 'dqueen_album_marks_v3';
     const GROUP_MAP = Object.fromEntries(groups.map((g) => [g.slug, g]));
 
     let activeSlug = groups[0]?.slug || '';
-    let deletedMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    let marksMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
 
     const galleryEl = document.getElementById('gallery');
     const markFilter = document.getElementById('markFilter');
@@ -180,7 +196,8 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
     const lbImg = document.getElementById('lbImg');
     const lbTitle = document.getElementById('lbTitle');
     const lbDownload = document.getElementById('lbDownload');
-    const lbMark = document.getElementById('lbMark');
+    const lbDel = document.getElementById('lbDel');
+    const lbRep = document.getElementById('lbRep');
     let currentIdx = 0;
 
     async function fetchCloudMarks() {
@@ -188,17 +205,17 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
         const res = await fetch(`${SUPABASE_URL}/rest/v1/album_marks?select=slug,deleted_slides`, {
           headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` }
         });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (!res.ok) throw new Error();
         const rows = await res.json();
         const nextMap = {};
         for (const r of rows) {
           nextMap[r.slug] = Array.isArray(r.deleted_slides) ? r.deleted_slides : [];
         }
-        deletedMap = { ...deletedMap, ...nextMap };
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(deletedMap));
+        marksMap = { ...marksMap, ...nextMap };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(marksMap));
         syncDot.classList.add('ok');
         syncDot.title = 'Tersinkron Cloud';
-        updateFilterLabel();
+        updateFilterLabels();
         renderGallery();
       } catch {
         syncDot.classList.remove('ok');
@@ -207,8 +224,8 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
     }
 
     async function pushCloudMark(slug, list) {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(deletedMap));
-      updateFilterLabel();
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(marksMap));
+      updateFilterLabels();
       try {
         const res = await fetch(`${SUPABASE_URL}/rest/v1/album_marks?on_conflict=slug`, {
           method: 'POST',
@@ -227,25 +244,32 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       }
     }
 
-    function isMarked(slideNum) {
-      return (deletedMap[activeSlug] || []).includes(slideNum);
+    function getState(slideNum) {
+      const list = marksMap[activeSlug] || [];
+      if (list.includes(slideNum)) return 'del';
+      if (list.includes(-slideNum)) return 'rep';
+      return 'none';
     }
 
-    function toggleMark(slideNum) {
-      const list = [...(deletedMap[activeSlug] || [])];
-      const idx = list.indexOf(slideNum);
-      if (idx === -1) list.push(slideNum);
-      else list.splice(idx, 1);
-      list.sort((a, b) => a - b);
-      deletedMap[activeSlug] = list;
+    function setState(slideNum, target) {
+      let list = (marksMap[activeSlug] || []).filter((n) => n !== slideNum && n !== -slideNum);
+      const cur = getState(slideNum);
+      if (cur !== target) {
+        list.push(target === 'del' ? slideNum : -slideNum);
+      }
+      list.sort((a, b) => Math.abs(a) - Math.abs(b));
+      marksMap[activeSlug] = list;
       renderGallery();
-      if (lb.classList.contains('open')) syncLbMark();
+      if (lb.classList.contains('open')) syncLbBtns();
       pushCloudMark(activeSlug, list);
     }
 
-    function updateFilterLabel() {
-      const count = (deletedMap[activeSlug] || []).length;
-      markFilter.options[2].textContent = `Dihapus (${count})`;
+    function updateFilterLabels() {
+      const list = marksMap[activeSlug] || [];
+      const delCount = list.filter((n) => n > 0).length;
+      const repCount = list.filter((n) => n < 0).length;
+      markFilter.options[2].textContent = `Hapus (${delCount})`;
+      markFilter.options[3].textContent = `Ganti (${repCount})`;
     }
 
     function renderGallery() {
@@ -253,19 +277,30 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       const mf = markFilter.value;
 
       galleryEl.innerHTML = items.map((item, idx) => {
-        const marked = isMarked(item.slide);
-        const match = mf === 'all' || (mf === 'deleted' && marked) || (mf === 'keep' && !marked);
+        const st = getState(item.slide);
+        const match =
+          mf === 'all' ||
+          (mf === 'deleted' && st === 'del') ||
+          (mf === 'replace' && st === 'rep') ||
+          (mf === 'keep' && st === 'none');
+        const cls = st === 'del' ? 'is-del' : st === 'rep' ? 'is-rep' : '';
+        const stamp = st === 'del' ? 'DIHAPUS' : st === 'rep' ? 'DIGANTI' : '';
+
         return `
-          <article class="card ${marked ? 'marked' : ''} ${match ? '' : 'hidden'}">
+          <article class="card ${cls} ${match ? '' : 'hidden'}">
             <button class="thumb" type="button" data-open="${idx}">
               <img src="${item.src}" alt="Hal. ${item.slide}" loading="lazy" />
               <span class="hal">Hal. ${item.slide}</span>
-              <span class="del-tag">DIHAPUS</span>
+              ${item.price ? `<span class="price">${item.price}</span>` : ''}
+              <span class="stamp">${stamp}</span>
             </button>
             <div class="foot">
               <a class="btn btn-ghost" href="${item.src}" download="${item.file}">Download</a>
-              <button class="btn btn-del ${marked ? 'active' : ''}" type="button" data-mark="${item.slide}">
-                ${marked ? 'Batal' : 'Hapus'}
+              <button class="btn btn-del ${st === 'del' ? 'active' : ''}" type="button" data-del="${item.slide}">
+                ${st === 'del' ? 'Batal' : 'Hapus'}
+              </button>
+              <button class="btn btn-rep ${st === 'rep' ? 'active' : ''}" type="button" data-rep="${item.slide}">
+                ${st === 'rep' ? 'Batal' : 'Ganti'}
               </button>
             </div>
           </article>
@@ -275,16 +310,21 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       galleryEl.querySelectorAll('[data-open]').forEach((b) => {
         b.addEventListener('click', () => openLb(Number(b.dataset.open)));
       });
-      galleryEl.querySelectorAll('[data-mark]').forEach((b) => {
-        b.addEventListener('click', () => toggleMark(Number(b.dataset.mark)));
+      galleryEl.querySelectorAll('[data-del]').forEach((b) => {
+        b.addEventListener('click', () => setState(Number(b.dataset.del), 'del'));
+      });
+      galleryEl.querySelectorAll('[data-rep]').forEach((b) => {
+        b.addEventListener('click', () => setState(Number(b.dataset.rep), 'rep'));
       });
     }
 
-    function syncLbMark() {
+    function syncLbBtns() {
       const item = GROUP_MAP[activeSlug].items[currentIdx];
-      const marked = isMarked(item.slide);
-      lbMark.textContent = marked ? 'Batal' : 'Hapus';
-      lbMark.classList.toggle('active', marked);
+      const st = getState(item.slide);
+      lbDel.textContent = st === 'del' ? 'Batal' : 'Hapus';
+      lbDel.classList.toggle('active', st === 'del');
+      lbRep.textContent = st === 'rep' ? 'Batal' : 'Ganti';
+      lbRep.classList.toggle('active', st === 'rep');
     }
 
     function openLb(idx) {
@@ -292,10 +332,10 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       currentIdx = (idx + items.length) % items.length;
       const item = items[currentIdx];
       lbImg.src = item.src;
-      lbTitle.textContent = `${GROUP_MAP[activeSlug].name} — Hal. ${item.slide}`;
+      lbTitle.textContent = `${GROUP_MAP[activeSlug].name} — Hal. ${item.slide}${item.price ? ' • ' + item.price : ''}`;
       lbDownload.href = item.src;
       lbDownload.download = item.file;
-      syncLbMark();
+      syncLbBtns();
       lb.classList.add('open');
       document.body.classList.add('lock');
     }
@@ -305,7 +345,8 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       document.body.classList.remove('lock');
     }
 
-    lbMark.addEventListener('click', () => toggleMark(GROUP_MAP[activeSlug].items[currentIdx].slide));
+    lbDel.addEventListener('click', () => setState(GROUP_MAP[activeSlug].items[currentIdx].slide, 'del'));
+    lbRep.addEventListener('click', () => setState(GROUP_MAP[activeSlug].items[currentIdx].slide, 'rep'));
     document.getElementById('lbClose').addEventListener('click', closeLb);
     document.getElementById('lbPrev').addEventListener('click', () => openLb(currentIdx - 1));
     document.getElementById('lbNext').addEventListener('click', () => openLb(currentIdx + 1));
@@ -320,7 +361,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       btn.addEventListener('click', () => {
         activeSlug = btn.dataset.slug;
         document.querySelectorAll('#catalogTabs .tab').forEach((b) => b.classList.toggle('active', b === btn));
-        updateFilterLabel();
+        updateFilterLabels();
         renderGallery();
       });
     });
@@ -330,7 +371,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
     const btnZip = document.getElementById('btnZip');
     btnZip.addEventListener('click', async () => {
       if (typeof JSZip === 'undefined') return;
-      const items = (GROUP_MAP[activeSlug]?.items || []).filter((x) => !isMarked(x.slide));
+      const items = (GROUP_MAP[activeSlug]?.items || []).filter((x) => getState(x.slide) !== 'del');
       btnZip.disabled = true;
       const orig = btnZip.textContent;
       try {
@@ -354,7 +395,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       }
     });
 
-    updateFilterLabel();
+    updateFilterLabels();
     renderGallery();
     fetchCloudMarks();
     setInterval(fetchCloudMarks, 6000);
