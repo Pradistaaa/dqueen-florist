@@ -57,21 +57,18 @@ export const katalog: Katalog[] = [
     file: "bunga-papan-biasa.pdf"
   },
   {
-    slug: "buket-bunga", nama: "Buket Bunga", hal: 67, upd: "30 Nov 2026", v: "20261130", harga: "Mulai Rp100.000",
+    slug: "buket-bunga", nama: "Buket Bunga", hal: 51, upd: "10 Des 2026", v: "20261210", harga: "Mulai Rp100.000",
     desc: "Buket bunga segar, dari mawar sampai hortensia, cocok untuk anniversary dan ulang tahun. Gratis kartu ucapan.",
     file: "buket-bunga.pdf",
-    batas: [{ setelah: 6, judul: "100rb" },
-    { setelah: 9, judul: "150rb" },
-    { setelah: 11, judul: "199rb" },
-    { setelah: 19, judul: "250rb" },
-    { setelah: 26, judul: "350rb" },
-    { setelah: 32, judul: "450rb" },
-    { setelah: 35, judul: "550rb" },
-    { setelah: 45, judul: "500rb" },
-    { setelah: 52, judul: "599rb" },
-    { setelah: 58, judul: "600rb" },
-    { setelah: 61, judul: "750rb" },
-    { setelah: 13, judul: "1jt", }]
+    batas: [
+      { setelah: 1, judul: "Daftar Harga Khusus" },
+      { setelah: 6, judul: "100rb – 150rb" },
+      { setelah: 11, judul: "199rb – 250rb" },
+      { setelah: 24, judul: "350rb – 450rb" },
+      { setelah: 31, judul: "500rb – 599rb" },
+      { setelah: 40, judul: "650rb – 1jt" },
+      { setelah: 46, judul: "Graduation" },
+    ]
   },
   {
     slug: "pita-dekorasi", nama: "Pita Dekorasi", hal: 31, upd: "1 Des 2026", v: "20261201", harga: "Mulai Rp45.000",
