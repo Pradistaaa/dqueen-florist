@@ -1244,14 +1244,6 @@ export const albumGroups: AlbumGroup[] = [
         "ket": "Rp 590,000 - Bunga Segar dan Spon. - Tinggi Kurang lebih 1,5 Meter. - Lebar proporsional. - Bisa Custom. - Har"
       },
       {
-        "slide": 3,
-        "kategori": "Bunga Dukacita",
-        "file": "hal-003-foto-2.jp2",
-        "src": "/album-foto/bunga-dukacita/hal-003-foto-2.jp2",
-        "price": "Rp 590,000",
-        "ket": "Rp 590,000 - Bunga Segar dan Spon. - Tinggi Kurang lebih 1,5 Meter. - Lebar proporsional. - Bisa Custom. - Har"
-      },
-      {
         "slide": 4,
         "kategori": "Bunga Dukacita",
         "file": "hal-004-foto-1.jpg",
@@ -1260,26 +1252,10 @@ export const albumGroups: AlbumGroup[] = [
         "ket": "Rp 590,000 - Bunga Segar dan spon. - Tinggi Kurang lebih 1,5 Meter. - Lebar proporsional. - Bisa Custom. - Har"
       },
       {
-        "slide": 4,
-        "kategori": "Bunga Dukacita",
-        "file": "hal-004-foto-2.jp2",
-        "src": "/album-foto/bunga-dukacita/hal-004-foto-2.jp2",
-        "price": "Rp 590,000",
-        "ket": "Rp 590,000 - Bunga Segar dan spon. - Tinggi Kurang lebih 1,5 Meter. - Lebar proporsional. - Bisa Custom. - Har"
-      },
-      {
         "slide": 5,
         "kategori": "Bunga Dukacita",
         "file": "hal-005-foto-1.jpg",
         "src": "/album-foto/bunga-dukacita/hal-005-foto-1.jpg",
-        "price": "Rp 690,000",
-        "ket": "Rp 690,000 - Bunga Fresh mix Anggrek artificial dan variasi  spon. - Tinggi Kurang lebih 1,5 Meter. - Diamater"
-      },
-      {
-        "slide": 5,
-        "kategori": "Bunga Dukacita",
-        "file": "hal-005-foto-2.jp2",
-        "src": "/album-foto/bunga-dukacita/hal-005-foto-2.jp2",
         "price": "Rp 690,000",
         "ket": "Rp 690,000 - Bunga Fresh mix Anggrek artificial dan variasi  spon. - Tinggi Kurang lebih 1,5 Meter. - Diamater"
       },
@@ -5028,14 +5004,6 @@ export const albumGroups: AlbumGroup[] = [
         "ket": "IDR 150,000 - Buket bunga artificial premium. - Untuk setiap pemesanan bunga artificial, akan kami  usahakan p"
       },
       {
-        "slide": 61,
-        "kategori": "Artificial",
-        "file": "hal-061-foto-2.jp2",
-        "src": "/album-foto/artificial/hal-061-foto-2.jp2",
-        "price": "IDR 150,000",
-        "ket": "IDR 150,000 - Buket bunga artificial premium. - Untuk setiap pemesanan bunga artificial, akan kami  usahakan p"
-      },
-      {
         "slide": 62,
         "kategori": "Artificial",
         "file": "hal-062-foto-1.jpg",
@@ -5106,6 +5074,1200 @@ export const albumGroups: AlbumGroup[] = [
         "src": "/album-foto/artificial/hal-070-foto-1.jpg",
         "price": "IDR 100,000",
         "ket": "- Buket BungaArtificial Premium. - Untuk setiap pesanan bunga artificial, akan kami  usahakan proses yg terbai"
+      }
+    ]
+  },
+  {
+    "slug": "hari-raya",
+    "name": "Hari Raya",
+    "items": [
+      {
+        "slide": 1,
+        "kategori": "Hari Raya",
+        "file": "hal-001-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-001-foto-1.jpg",
+        "price": "",
+        "ket": ""
+      },
+      {
+        "slide": 3,
+        "kategori": "Hari Raya",
+        "file": "hal-003-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-003-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Bunga Box Fresh Lili 1 tangkai ( kalau  mekar semua 2 bunga ) mix hortensia mix  aster. - Dapat "
+      },
+      {
+        "slide": 4,
+        "kategori": "Hari Raya",
+        "file": "hal-004-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-004-foto-1.jpg",
+        "price": "IDR 250,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 40-50 cm - Free Kartu Ucapan ( Ucapan tidak "
+      },
+      {
+        "slide": 5,
+        "kategori": "Hari Raya",
+        "file": "hal-005-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-005-foto-1.jpg",
+        "price": "IDR 250,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50-60 cm - Free Kartu Ucapan ( Ucapan tidak "
+      },
+      {
+        "slide": 6,
+        "kategori": "Hari Raya",
+        "file": "hal-006-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-006-foto-1.jpg",
+        "price": "IDR 290,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 40-50 cm - Free Kartu Ucapan ( Ucapan tidak "
+      },
+      {
+        "slide": 7,
+        "kategori": "Hari Raya",
+        "file": "hal-007-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-007-foto-1.jpg",
+        "price": "IDR 350,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50-60 cm - Free Kartu Ucapan ( Ucapan tidak "
+      },
+      {
+        "slide": 8,
+        "kategori": "Hari Raya",
+        "file": "hal-008-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-008-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50-60 cm - Free Kartu Ucapan ( Ucapan tidak "
+      },
+      {
+        "slide": 9,
+        "kategori": "Hari Raya",
+        "file": "hal-009-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-009-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50-60 cm. - Free Kartu Ucapan ( Ucapan tidak"
+      },
+      {
+        "slide": 10,
+        "kategori": "Hari Raya",
+        "file": "hal-010-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-010-foto-1.jpg",
+        "price": "IDR 490,000",
+        "ket": "- Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50-60 cm - Free Kartu Ucapan ( Ucapan tidak "
+      },
+      {
+        "slide": 11,
+        "kategori": "Hari Raya",
+        "file": "hal-011-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-011-foto-1.jpg",
+        "price": "IDR 299,000",
+        "ket": "IDR 299,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 11,
+        "kategori": "Hari Raya",
+        "file": "hal-011-foto-2.jpg",
+        "src": "/album-foto/hari-raya/hal-011-foto-2.jpg",
+        "price": "IDR 299,000",
+        "ket": "IDR 299,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 11,
+        "kategori": "Hari Raya",
+        "file": "hal-011-foto-3.jpg",
+        "src": "/album-foto/hari-raya/hal-011-foto-3.jpg",
+        "price": "IDR 299,000",
+        "ket": "IDR 299,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 11,
+        "kategori": "Hari Raya",
+        "file": "hal-011-foto-4.jpg",
+        "src": "/album-foto/hari-raya/hal-011-foto-4.jpg",
+        "price": "IDR 299,000",
+        "ket": "IDR 299,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 12,
+        "kategori": "Hari Raya",
+        "file": "hal-012-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-012-foto-1.jpg",
+        "price": "IDR 499,000",
+        "ket": "IDR 499,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Vas ( Dapat disesuaikan oleh kami  dengan stok"
+      },
+      {
+        "slide": 12,
+        "kategori": "Hari Raya",
+        "file": "hal-012-foto-2.jpg",
+        "src": "/album-foto/hari-raya/hal-012-foto-2.jpg",
+        "price": "IDR 499,000",
+        "ket": "IDR 499,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Vas ( Dapat disesuaikan oleh kami  dengan stok"
+      },
+      {
+        "slide": 12,
+        "kategori": "Hari Raya",
+        "file": "hal-012-foto-3.jpg",
+        "src": "/album-foto/hari-raya/hal-012-foto-3.jpg",
+        "price": "IDR 499,000",
+        "ket": "IDR 499,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Vas ( Dapat disesuaikan oleh kami  dengan stok"
+      },
+      {
+        "slide": 12,
+        "kategori": "Hari Raya",
+        "file": "hal-012-foto-4.jpg",
+        "src": "/album-foto/hari-raya/hal-012-foto-4.jpg",
+        "price": "IDR 499,000",
+        "ket": "IDR 499,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Vas ( Dapat disesuaikan oleh kami  dengan stok"
+      },
+      {
+        "slide": 13,
+        "kategori": "Hari Raya",
+        "file": "hal-013-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-013-foto-1.jpg",
+        "price": "IDR 180,000",
+        "ket": "IDR 180,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 13,
+        "kategori": "Hari Raya",
+        "file": "hal-013-foto-2.jpg",
+        "src": "/album-foto/hari-raya/hal-013-foto-2.jpg",
+        "price": "IDR 180,000",
+        "ket": "IDR 180,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 13,
+        "kategori": "Hari Raya",
+        "file": "hal-013-foto-3.jpg",
+        "src": "/album-foto/hari-raya/hal-013-foto-3.jpg",
+        "price": "IDR 180,000",
+        "ket": "IDR 180,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 13,
+        "kategori": "Hari Raya",
+        "file": "hal-013-foto-4.jpg",
+        "src": "/album-foto/hari-raya/hal-013-foto-4.jpg",
+        "price": "IDR 180,000",
+        "ket": "IDR 180,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 14,
+        "kategori": "Hari Raya",
+        "file": "hal-014-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-014-foto-1.jpg",
+        "price": "IDR 299,000",
+        "ket": "IDR 299,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 15,
+        "kategori": "Hari Raya",
+        "file": "hal-015-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-015-foto-1.jpg",
+        "price": "IDR 499,000",
+        "ket": "IDR 499,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Vas ( Dapat disesuaikan oleh  kami dengan stok"
+      },
+      {
+        "slide": 16,
+        "kategori": "Hari Raya",
+        "file": "hal-016-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-016-foto-1.jpg",
+        "price": "IDR 200,000",
+        "ket": "IDR 200,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 17,
+        "kategori": "Hari Raya",
+        "file": "hal-017-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-017-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 18,
+        "kategori": "Hari Raya",
+        "file": "hal-018-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-018-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Fresh Flowers. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan ( Uca"
+      },
+      {
+        "slide": 19,
+        "kategori": "Hari Raya",
+        "file": "hal-019-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-019-foto-1.jpg",
+        "price": "IDR 750,000",
+        "ket": "IDR 750,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 20,
+        "kategori": "Hari Raya",
+        "file": "hal-020-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-020-foto-1.jpg",
+        "price": "IDR 299,000",
+        "ket": "IDR 299,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 21,
+        "kategori": "Hari Raya",
+        "file": "hal-021-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-021-foto-1.jpg",
+        "price": "IDR 180,000",
+        "ket": "IDR 180,000 - Bunga Fresh Aster. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan ( Ucapa"
+      },
+      {
+        "slide": 22,
+        "kategori": "Hari Raya",
+        "file": "hal-022-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-022-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan "
+      },
+      {
+        "slide": 23,
+        "kategori": "Hari Raya",
+        "file": "hal-023-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-023-foto-1.jpg",
+        "price": "IDR 4",
+        "ket": "IDR 4 50,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Tinggi Kurleb 50 – 60 cm. - Free Kartu Ucapan"
+      },
+      {
+        "slide": 24,
+        "kategori": "Hari Raya",
+        "file": "hal-024-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-024-foto-1.jpg",
+        "price": "IDR 850,000",
+        "ket": "IDR 850,000 - Bunga Artificial Premium. - Bisa Custom Nuansa. - Vas premium dilapisi kain Velvet. - Tinggi Kur"
+      },
+      {
+        "slide": 26,
+        "kategori": "Hari Raya",
+        "file": "hal-026-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-026-foto-1.jpg",
+        "price": "IDR 50,000",
+        "ket": "IDR 50,000 Versi Spesial - Bahan Spon, isi 1pompom. - 2 warna @60.000 - 3 warna @ 70.000 - Free tali 2meter. -"
+      },
+      {
+        "slide": 27,
+        "kategori": "Hari Raya",
+        "file": "hal-027-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-027-foto-1.jpg",
+        "price": "IDR 350.000",
+        "ket": "IDR 350.000 Bahan foam dibungkus bahan spon. Tinggi 70 cm. Dapat custom warna. Harga exclude accessories natal"
+      },
+      {
+        "slide": 28,
+        "kategori": "Hari Raya",
+        "file": "hal-028-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-028-foto-1.jpg",
+        "price": "IDR 490.000",
+        "ket": "IDR 490.000 Bahan foam dibungkus bahan spon. Tinggi 70 cm. Dapat custom warna. Harga include accessories all. "
+      },
+      {
+        "slide": 29,
+        "kategori": "Hari Raya",
+        "file": "hal-029-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-029-foto-1.jpg",
+        "price": "IDR 390.000",
+        "ket": "IDR 390.000 Bahan foam dilapis bahan kertas krep. Tinggi 100 cm Dapat custom warna. Harga exclude accessories "
+      },
+      {
+        "slide": 30,
+        "kategori": "Hari Raya",
+        "file": "hal-030-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-030-foto-1.jpg",
+        "price": "IDR 510,000",
+        "ket": "IDR 510,000 Bahan foam dilapis bahan kertas krep. Tinggi 100 cm Dapat custom warna. Harga include accessories "
+      },
+      {
+        "slide": 31,
+        "kategori": "Hari Raya",
+        "file": "hal-031-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-031-foto-1.jpg",
+        "price": "",
+        "ket": "Bahan Busa ( dibungkus kain satin premium ). Ketebalan 2 cm. Belum termasuk ongkir. Proses 3 jam. ( harap antr"
+      },
+      {
+        "slide": 32,
+        "kategori": "Hari Raya",
+        "file": "hal-032-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-032-foto-1.jpg",
+        "price": "",
+        "ket": "*Harga 790.000*. Panjang jambul 70 cm. Lebar jambul 60 cm. Panjang juntaian 2 m. *Harga 890,000.* Panjang jamb"
+      },
+      {
+        "slide": 33,
+        "kategori": "Hari Raya",
+        "file": "hal-033-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-033-foto-1.jpg",
+        "price": "",
+        "ket": "*Harga 1,200,000.* Panjang Jambul 110 cm . Lebar jambul 60 cm. Panjang juntaian 2 m. *Harga 1,300,000.* Panjan"
+      },
+      {
+        "slide": 34,
+        "kategori": "Hari Raya",
+        "file": "hal-034-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-034-foto-1.jpg",
+        "price": "",
+        "ket": "*Harga 1,600,000.* Panjang jambul 150 cm. Lebar jambul 75 cm. Panjang juntaian 2 m. *Harga 1,700,000.* Panjang"
+      },
+      {
+        "slide": 36,
+        "kategori": "Hari Raya",
+        "file": "hal-036-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-036-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 Isi Bunga Segar Mawar2  0 tangkai mix bunga lainnya. Jika, ada Penambahan mawar harga 25k pertangk"
+      },
+      {
+        "slide": 37,
+        "kategori": "Hari Raya",
+        "file": "hal-037-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-037-foto-1.jpg",
+        "price": "IDR 450,000",
+        "ket": "IDR 450,000 Buket  Jayen/Jumbo/Valen tine - Bunga segar mawar 10 tangkai. - Dapat custom warna. - Free kartu u"
+      },
+      {
+        "slide": 38,
+        "kategori": "Hari Raya",
+        "file": "hal-038-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-038-foto-1.jpg",
+        "price": "IDR 450,000",
+        "ket": "IDR 450,000 Buket  Jayen/Jumbo/Valen tine- Bunga segar mawar 10 tangkai. - Dapat custom warna. - Free kartu uc"
+      },
+      {
+        "slide": 39,
+        "kategori": "Hari Raya",
+        "file": "hal-039-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-039-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "IDR 599,000 Balon Foil premium. Dapat custom warna. Ketahanan 2 hari. Free kartu ucapan ( ucapan tidak daoat d"
+      },
+      {
+        "slide": 40,
+        "kategori": "Hari Raya",
+        "file": "hal-040-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-040-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "IDR 599,000 Balon Foil premium. Dapat custom warna. Ketahanan 2 hari. Free kartu ucapan ( ucapan tidak daoat d"
+      },
+      {
+        "slide": 41,
+        "kategori": "Hari Raya",
+        "file": "hal-041-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-041-foto-1.jpg",
+        "price": "IDR390,000",
+        "ket": "IDR390,000 -Bunga Artifical premium impor. -Sudah ada cokelat ferarro -bisa custom nuansa. -Proses 1-2jam. -Fr"
+      },
+      {
+        "slide": 42,
+        "kategori": "Hari Raya",
+        "file": "hal-042-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-042-foto-1.jpg",
+        "price": "IDR 490,000",
+        "ket": "Harga sudah termasuk Boneka, UcapanStiker. Free Boneka. Tambah stiker standart 50k Sudah penambahan custom uca"
+      },
+      {
+        "slide": 43,
+        "kategori": "Hari Raya",
+        "file": "hal-043-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-043-foto-1.jpg",
+        "price": "IDR650,000",
+        "ket": "IDR650,000 BungaArtificial Premium Balon Boneka Premium dapat sepasang (Boneka  diatur dari kami dan  tidak ja"
+      },
+      {
+        "slide": 44,
+        "kategori": "Hari Raya",
+        "file": "hal-044-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-044-foto-1.jpg",
+        "price": "IDR650,000",
+        "ket": "IDR650,000 Bunga Segar & balon premium. Mawar 20 tangkai Tinggi Kurang lebih 30-40 Cm. Lebar Proposional, Bisa"
+      },
+      {
+        "slide": 45,
+        "kategori": "Hari Raya",
+        "file": "hal-045-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-045-foto-1.jpg",
+        "price": "IDR350,000",
+        "ket": "IDR350,000 2 tangkai Bunga FreshMawar. Tambah mawar 25k/tangkai. 5 wafer beng beng cokelat. Boneka Premium ( B"
+      },
+      {
+        "slide": 46,
+        "kategori": "Hari Raya",
+        "file": "hal-046-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-046-foto-1.jpg",
+        "price": "IDR350,000",
+        "ket": "IDR350,000 2 tangkai BungaFresh Mawar. Tambah mawar 25k/tangkai. 5 wafer beng beng cokelat. Boneka Premium ( B"
+      },
+      {
+        "slide": 47,
+        "kategori": "Hari Raya",
+        "file": "hal-047-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-047-foto-1.jpg",
+        "price": "IDR1.500,000",
+        "ket": "IDR1.500,000 Bunga mawar fresh premium. Penambahan Rp.200.000 setiap highseason ( Natal / Valentine / Idul Fit"
+      },
+      {
+        "slide": 48,
+        "kategori": "Hari Raya",
+        "file": "hal-048-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-048-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 Cokelat ferero 20 pcs mix baby breath. Diameter keseluruhan kurleb 20 cm. Tinggi keseluruhan 30 cm"
+      },
+      {
+        "slide": 49,
+        "kategori": "Hari Raya",
+        "file": "hal-049-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-049-foto-1.jpg",
+        "price": "IDR 390,000.",
+        "ket": "Buket Cokelat 3 silverqueen dan 2 bengbeng Bunga Artificial premium Lebar Proposional. Dapat custom warna. Fre"
+      },
+      {
+        "slide": 50,
+        "kategori": "Hari Raya",
+        "file": "hal-050-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-050-foto-1.jpg",
+        "price": "IDR 250,000",
+        "ket": "IDR 250,000 Buket Snack  ( Sudah termasuk snack seperti Digambar, Snack tidak  selalu sama persis, sesuai stok"
+      },
+      {
+        "slide": 50,
+        "kategori": "Hari Raya",
+        "file": "hal-050-foto-2.jpg",
+        "src": "/album-foto/hari-raya/hal-050-foto-2.jpg",
+        "price": "IDR 250,000",
+        "ket": "IDR 250,000 Buket Snack  ( Sudah termasuk snack seperti Digambar, Snack tidak  selalu sama persis, sesuai stok"
+      },
+      {
+        "slide": 50,
+        "kategori": "Hari Raya",
+        "file": "hal-050-foto-3.jpg",
+        "src": "/album-foto/hari-raya/hal-050-foto-3.jpg",
+        "price": "IDR 250,000",
+        "ket": "IDR 250,000 Buket Snack  ( Sudah termasuk snack seperti Digambar, Snack tidak  selalu sama persis, sesuai stok"
+      },
+      {
+        "slide": 50,
+        "kategori": "Hari Raya",
+        "file": "hal-050-foto-4.jpg",
+        "src": "/album-foto/hari-raya/hal-050-foto-4.jpg",
+        "price": "IDR 250,000",
+        "ket": "IDR 250,000 Buket Snack  ( Sudah termasuk snack seperti Digambar, Snack tidak  selalu sama persis, sesuai stok"
+      },
+      {
+        "slide": 51,
+        "kategori": "Hari Raya",
+        "file": "hal-051-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-051-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 “Hanya Jasa Saja, belum include Uang Kertas” Uang dari pemesan. Uang kertas bebas pecahan berapasa"
+      },
+      {
+        "slide": 51,
+        "kategori": "Hari Raya",
+        "file": "hal-051-foto-2.jpg",
+        "src": "/album-foto/hari-raya/hal-051-foto-2.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 “Hanya Jasa Saja, belum include Uang Kertas” Uang dari pemesan. Uang kertas bebas pecahan berapasa"
+      },
+      {
+        "slide": 52,
+        "kategori": "Hari Raya",
+        "file": "hal-052-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-052-foto-1.jpg",
+        "price": "IDR 590,000",
+        "ket": "IDR 590,000 - Mawar artificial. - Maksimal uang 30 lembar. - Hanya Jasa Rangkaian dan bunga ( Belum  dengan ua"
+      },
+      {
+        "slide": 53,
+        "kategori": "Hari Raya",
+        "file": "hal-053-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-053-foto-1.jpg",
+        "price": "IDR 90.000",
+        "ket": "IDR 90.000 Bunga Fresh Hortensia. Proses 1-2 jam. Free Kartu ucapan. Dapat custom warna. Sertakan juga nomor h"
+      },
+      {
+        "slide": 54,
+        "kategori": "Hari Raya",
+        "file": "hal-054-foto-1.jpg",
+        "src": "/album-foto/hari-raya/hal-054-foto-1.jpg",
+        "price": "IDR 300,000",
+        "ket": "IDR 300,000 - Bunga Fresh garbera mix matahari fresh 2 tangkai. - Proses 2-3 jam. - Free Kartu ucapan ( ucapan"
+      }
+    ]
+  },
+  {
+    "slug": "bunga-vas",
+    "name": "Bunga Vas",
+    "items": [
+      {
+        "slide": 1,
+        "kategori": "Bunga Vas",
+        "file": "hal-001-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-001-foto-1.jpg",
+        "price": "",
+        "ket": ""
+      },
+      {
+        "slide": 2,
+        "kategori": "Bunga Vas",
+        "file": "hal-002-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-002-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "- Tinggi 60 cm - Daun Fresh - Semua daun pilihan. - Vas sesuai stok yang ada. - Ketahanan 3-4 hari - Khusus da"
+      },
+      {
+        "slide": 3,
+        "kategori": "Bunga Vas",
+        "file": "hal-003-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-003-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "- Tinggi 60 cm. - Daun Fresh. - Vas sesuai stok yang ada. - Semua daun pilihan - Ketahanan 3-4 hari - Khusus d"
+      },
+      {
+        "slide": 4,
+        "kategori": "Bunga Vas",
+        "file": "hal-004-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-004-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "- Bunga Fresh Monalisa, Garbera mix hortensia. - Tinggi 50-60 cm. - Free kartu ucapan ( ucapan tidak dapat dir"
+      },
+      {
+        "slide": 5,
+        "kategori": "Bunga Vas",
+        "file": "hal-005-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-005-foto-1.jpg",
+        "price": "IDR 490,000",
+        "ket": "- Bunga Fresh Monalisa, Garbera mix hortensia. - Bunga Fresh mawar 5 tangkai. - Ketahanan 1-2 hari. - Tinggi 5"
+      },
+      {
+        "slide": 6,
+        "kategori": "Bunga Vas",
+        "file": "hal-006-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-006-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 Bunga Fresh Flowers,  terkecuali daunnya Antarium artificial. Dapat custom warna. Sudah dengan Bak"
+      },
+      {
+        "slide": 7,
+        "kategori": "Bunga Vas",
+        "file": "hal-007-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-007-foto-1.jpg",
+        "price": "IDR 350,000",
+        "ket": "Bunga Fresh Hortensia mix kalimero. Tinggi 50-60 cm. Free kartu ucapan ( ucapan tidak dapat direvisi ). Proses"
+      },
+      {
+        "slide": 8,
+        "kategori": "Bunga Vas",
+        "file": "hal-008-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-008-foto-1.jpg",
+        "price": "IDR 350,000",
+        "ket": "IDR 350,000 Bunga Fresh Hortensia ,garbera dan mix aster. Mix daun artifical Tinggi 50-60 cm. Free kartu ucapa"
+      },
+      {
+        "slide": 9,
+        "kategori": "Bunga Vas",
+        "file": "hal-009-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-009-foto-1.jpg",
+        "price": "IDR 490,000",
+        "ket": "- Bunga Fresh Sedap Malam mix garbera 3 tangkai - Vas Keramik - Vas sesuai stok yang ada. - Sedap malam 10 tan"
+      },
+      {
+        "slide": 10,
+        "kategori": "Bunga Vas",
+        "file": "hal-010-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-010-foto-1.jpg",
+        "price": "IDR 690,000",
+        "ket": "- Bunga Fresh sedap malam 20 tangkai mix bunga  aster. - Vas sesuai stok yang ada. - Vas tidak selalu sama per"
+      },
+      {
+        "slide": 11,
+        "kategori": "Bunga Vas",
+        "file": "hal-011-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-011-foto-1.jpg",
+        "price": "IDR 890,000",
+        "ket": "IDR 890,000 - Bunga Fresh sedap malam 40 tangkai mix bunga  lainnya. - Vas sesuai stok yang ada. - Vas tidak s"
+      },
+      {
+        "slide": 12,
+        "kategori": "Bunga Vas",
+        "file": "hal-012-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-012-foto-1.jpg",
+        "price": "IDR 499,000",
+        "ket": "- Bunga Segar mawar 20 tangkai mix Hortensia. - Vas Keramik - Vas sesuai stok yang ada. - Tinggi Kurang lebih "
+      },
+      {
+        "slide": 13,
+        "kategori": "Bunga Vas",
+        "file": "hal-013-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-013-foto-1.jpg",
+        "price": "IDR 590,000",
+        "ket": "IDR 590,000 - Bunga Segar 20 tangkai mawar, carnation dan bunga lainnya. - Vas sesuai stok yang ada. - Vas Ker"
+      },
+      {
+        "slide": 14,
+        "kategori": "Bunga Vas",
+        "file": "hal-014-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-014-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "- Bunga Segar 20 tangkai mawar mix bunga  fresh lainnya. - Vas Keramik. - Vas sesuai stok yang ada. - Tinggi K"
+      },
+      {
+        "slide": 15,
+        "kategori": "Bunga Vas",
+        "file": "hal-015-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-015-foto-1.jpg",
+        "price": "IDR 790,000",
+        "ket": "- Bunga Segar. - Vas Premium. - Vas sesuai stok yang ada - Tinggi Kurang lebih 40-50 cm. - Bisa Custom Warna. "
+      },
+      {
+        "slide": 16,
+        "kategori": "Bunga Vas",
+        "file": "hal-016-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-016-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Bunga segar mawar 10 tangkai, mix bunga peoni. - Jika stok peoni mum tidak ada, maka kami akan  "
+      },
+      {
+        "slide": 17,
+        "kategori": "Bunga Vas",
+        "file": "hal-017-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-017-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 Bunga Vas Fresh. Bunga fresh 1 tangkai mawar mix bunga lainnya &  bunga matahari Vas Keramik bisa "
+      },
+      {
+        "slide": 18,
+        "kategori": "Bunga Vas",
+        "file": "hal-018-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-018-foto-1.jpg",
+        "price": "IDR 799,000",
+        "ket": "IDR 799,000 Bunga Segar 40 tangkai mawar Vas Keramik. Vas sesuai stok yang ada. Tinggi Kurang lebih 50-60 cm. "
+      },
+      {
+        "slide": 19,
+        "kategori": "Bunga Vas",
+        "file": "hal-019-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-019-foto-1.jpg",
+        "price": "IDR 790,000",
+        "ket": "IDR 790,000 - Bunga Segar mawar 20 tangkai + lili 1 tangkai. - Vas sesuai stok yang ada. - Vas Premium. - Ting"
+      },
+      {
+        "slide": 20,
+        "kategori": "Bunga Vas",
+        "file": "hal-020-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-020-foto-1.jpg",
+        "price": "IDR 750,000",
+        "ket": "IDR 750,000 - Bunga mawar 10 tangkai fresh, bunga lili 1 tangkai  mix aster. - Vas sesuai stok yang ada. - Tin"
+      },
+      {
+        "slide": 21,
+        "kategori": "Bunga Vas",
+        "file": "hal-021-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-021-foto-1.jpg",
+        "price": "IDR 750,000.",
+        "ket": "IDR 750,000. - Bunga segar lili  mix mawar fresh 10 tangkai. - Vas sesuai stok yang ada. - Vas Premium. - Ting"
+      },
+      {
+        "slide": 22,
+        "kategori": "Bunga Vas",
+        "file": "hal-022-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-022-foto-1.jpg",
+        "price": "IDR 750,000",
+        "ket": "- Bunga mawar 10 tangkai fresh, Lili dan Mix  bunga lainnya. - Keranjang sesuai stok yang ada. - Keranjang Pre"
+      },
+      {
+        "slide": 23,
+        "kategori": "Bunga Vas",
+        "file": "hal-023-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-023-foto-1.jpg",
+        "price": "IDR 850,000",
+        "ket": "IDR 850,000 - Bunga Segar mawar 20 tangkai mix lili 2 tangkai  ( kalau mekar semua 4 bunga ). - Vas sesuai sto"
+      },
+      {
+        "slide": 24,
+        "kategori": "Bunga Vas",
+        "file": "hal-024-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-024-foto-1.jpg",
+        "price": "IDR 850,000",
+        "ket": "IDR 850,000 - Bunga Segar. - Vas Premium. - Vas sesuai stok yang ada. - Tinggi Kurang lebih 40-50 cm. - Bisa C"
+      },
+      {
+        "slide": 25,
+        "kategori": "Bunga Vas",
+        "file": "hal-025-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-025-foto-1.jpg",
+        "price": "IDR 899,000",
+        "ket": "- Bunga mawar 20 tangkai dan lili fresh - Vas sesuai stok yang ada. - Vas Premium. - Tinggi Kurang lebih 40-50"
+      },
+      {
+        "slide": 26,
+        "kategori": "Bunga Vas",
+        "file": "hal-026-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-026-foto-1.jpg",
+        "price": "IDR 890,000",
+        "ket": "- Bunga Segar. - Vas Premium. - Vas sesuai stok yang ada. - Tinggi Kurang lebih 40-50 cm. - Bisa Custom Warna."
+      },
+      {
+        "slide": 27,
+        "kategori": "Bunga Vas",
+        "file": "hal-027-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-027-foto-1.jpg",
+        "price": "IDR 999,000",
+        "ket": "- Bunga Fresh : - Bunga Mawar 10 tangkai - Bunga Lily 2 tangkai ( kalau mekat 4 bunga)  tergantung kondisi. - "
+      },
+      {
+        "slide": 28,
+        "kategori": "Bunga Vas",
+        "file": "hal-028-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-028-foto-1.jpg",
+        "price": "IDR 850,000",
+        "ket": "IDR 850,000 - Bunga Segar mawar 30 tangkai - Keranjang sesuai stok yang ada. - Keranjang Rotan. - Tinggi Kuran"
+      },
+      {
+        "slide": 29,
+        "kategori": "Bunga Vas",
+        "file": "hal-029-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-029-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "- Bunga Fresh mawar 10 tangkai mix aster. - Keranjang sesuai stok yang ada. - Keranjang rotan. (model keranjan"
+      },
+      {
+        "slide": 30,
+        "kategori": "Bunga Vas",
+        "file": "hal-030-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-030-foto-1.jpg",
+        "price": "IDR 350.000",
+        "ket": "IDR 350.000 - Bunga Anggrek Fresh Premium, khusus  putih. - 1 tangkai. - Vas sesuai stok yang ada. - Vas keram"
+      },
+      {
+        "slide": 31,
+        "kategori": "Bunga Vas",
+        "file": "hal-031-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-031-foto-1.jpg",
+        "price": "IDR 650.000",
+        "ket": "IDR 650.000 Bunga Anggrek 2 tangkai Fresh Premium, Vas keramik dibungkus . Harga akan berubah saat high season"
+      },
+      {
+        "slide": 32,
+        "kategori": "Bunga Vas",
+        "file": "hal-032-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-032-foto-1.jpg",
+        "price": "IDR 950,000",
+        "ket": "- Bunga Anggrek Segar. - Vas sesuai stok yang ada. - Terdiri 3 tangkai Anggrek. - Vas Keramik. - Tinggi kurang"
+      },
+      {
+        "slide": 33,
+        "kategori": "Bunga Vas",
+        "file": "hal-033-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-033-foto-1.jpg",
+        "price": "IDR 1,500,000",
+        "ket": "- Bunga Segar. - Keranjang sesuai stok yang ada. - Vas Premium. - Tinggi Kurang lebih 40-50 cm. - Bisa Custom "
+      },
+      {
+        "slide": 34,
+        "kategori": "Bunga Vas",
+        "file": "hal-034-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-034-foto-1.jpg",
+        "price": "IDR 960,000",
+        "ket": "- Bunga Segar mawar 20 tangkai mix lili - Vas sesuai stok yang ada. - Vas Premium. - Tinggi Kurang lebih 50-60"
+      },
+      {
+        "slide": 35,
+        "kategori": "Bunga Vas",
+        "file": "hal-035-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-035-foto-1.jpg",
+        "price": "IDR 590,000",
+        "ket": "Bunga Fresh Peoni, Hortensia,  10 tangkai mawar. Keranjang sesuai stok yang ada. Bisa custom warna Vas rotan a"
+      },
+      {
+        "slide": 36,
+        "kategori": "Bunga Vas",
+        "file": "hal-036-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-036-foto-1.jpg",
+        "price": "IDR 1,900,000",
+        "ket": "- Bunga fresh premium pilihan. - Vas sesuai stok yang ada. - Warna anggrek tidak dijamin akan persis ya,  akan"
+      },
+      {
+        "slide": 37,
+        "kategori": "Bunga Vas",
+        "file": "hal-037-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-037-foto-1.jpg",
+        "price": "IDR 1,250,000",
+        "ket": "- Bunga fresh premium pilihan. - Vas sesuai stok yang ada. - Warna anggrek tidak dijamin akan persis ya, akan "
+      },
+      {
+        "slide": 38,
+        "kategori": "Bunga Vas",
+        "file": "hal-038-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-038-foto-1.jpg",
+        "price": "IDR 1,250,000",
+        "ket": "- Bunga fresh premium pilihan. - Vas sesuai stok yang ada. - Warna anggrek tidak dijamin akan persis ya, akan "
+      },
+      {
+        "slide": 39,
+        "kategori": "Bunga Vas",
+        "file": "hal-039-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-039-foto-1.jpg",
+        "price": "IDR 2.150.000",
+        "ket": "- Bunga fresh 7 tangkai premium pilihan. - Vas sesuai stok yang ada. - Warna anggrek tidak dijamin akan persis"
+      },
+      {
+        "slide": 40,
+        "kategori": "Bunga Vas",
+        "file": "hal-040-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-040-foto-1.jpg",
+        "price": "IDR 3.000.000",
+        "ket": "- Bunga fresh 10 tangkai premium pilihan. - Vas sesuai stok yang ada. - Warna anggrek tidak dijamin akan persi"
+      },
+      {
+        "slide": 41,
+        "kategori": "Bunga Vas",
+        "file": "hal-041-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-041-foto-1.jpg",
+        "price": "IDR 1,200,000",
+        "ket": "IDR 1,200,000 Bunga Anggrek dan Lili Fresh. Anggrek 2 tangkai 3 Tangkai lili ( kalua mekar 6 bunga tergantung "
+      },
+      {
+        "slide": 42,
+        "kategori": "Bunga Vas",
+        "file": "hal-042-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-042-foto-1.jpg",
+        "price": "IDR 1,550,000",
+        "ket": "- Bunga Segar anggrek 5 tangkai. - Tinggi kurang lebih 70-80 cm. - Bisa Custom Warna. - Free Kartu Ucapan. - S"
+      },
+      {
+        "slide": 43,
+        "kategori": "Bunga Vas",
+        "file": "hal-043-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-043-foto-1.jpg",
+        "price": "IDR 1,800,000",
+        "ket": "- Bunga mawar dan lily yang fresh dan premium - Vas sesuai stok yang ada. - Bisa custom warna - Supaya dapat l"
+      },
+      {
+        "slide": 44,
+        "kategori": "Bunga Vas",
+        "file": "hal-044-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-044-foto-1.jpg",
+        "price": "IDR 1,999,000",
+        "ket": "- Bunga Segar. - Vas sesuai stok yang ada. - Vas Keramik. - Tinggi kurang lebih 40-50 cm - Bisa Custom Warna. "
+      },
+      {
+        "slide": 45,
+        "kategori": "Bunga Vas",
+        "file": "hal-045-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-045-foto-1.jpg",
+        "price": "IDR 2,500,000",
+        "ket": "- Bunga Segar. - Keranjang sesuai stok yang ada. - Terdiri dari bunga mawar, peony dan lily di mix   dengan bu"
+      },
+      {
+        "slide": 46,
+        "kategori": "Bunga Vas",
+        "file": "hal-046-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-046-foto-1.jpg",
+        "price": "IDR 2,999,000",
+        "ket": "- Bunga Segar. - Vas sesuai stok yang ada. - Vas Keramik. - Tinggi kurang lebih 100-120 cm. - Bisa Custom Warn"
+      },
+      {
+        "slide": 47,
+        "kategori": "Bunga Vas",
+        "file": "hal-047-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-047-foto-1.jpg",
+        "price": "IDR 2,900,000",
+        "ket": "IDR 2,900,000 - Bunga Anggrek Segar Premium - Keranjang sesuai stok yang ada. - Terdiri 5 tangkai Anggrek. - D"
+      },
+      {
+        "slide": 48,
+        "kategori": "Bunga Vas",
+        "file": "hal-048-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-048-foto-1.jpg",
+        "price": "IDR 699,000",
+        "ket": "IDR 699,000 Bunga mawar 20 tangkai mix bunga carnation. Daun palem kering. Tinggi Kurang lebih 50-60 cm. Lebar"
+      },
+      {
+        "slide": 49,
+        "kategori": "Bunga Vas",
+        "file": "hal-049-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-049-foto-1.jpg",
+        "price": "IDR 1,999,000",
+        "ket": "Bunga Segar import premium. Tinggi Kurang lebih 70 cm. Lebar Proposional. Harga belum termasuk ongkir. Bisa Cu"
+      },
+      {
+        "slide": 50,
+        "kategori": "Bunga Vas",
+        "file": "hal-050-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-050-foto-1.jpg",
+        "price": "IDR 2,500,000",
+        "ket": "Bunga Segar import premium. Tinggi Kurang lebih 70- 80 Cm. Lebar Proposional. Harga belum termasuk ongkir. Bis"
+      },
+      {
+        "slide": 51,
+        "kategori": "Bunga Vas",
+        "file": "hal-051-foto-1.jpg",
+        "src": "/album-foto/bunga-vas/hal-051-foto-1.jpg",
+        "price": "IDR 2,500,000",
+        "ket": "Bunga Segar import premium. Tinggi Kurang lebih 70- 80 Cm. Lebar Proposional. Harga belum termasuk ongkir. Bis"
+      }
+    ]
+  },
+  {
+    "slug": "bunga-papan-kertas",
+    "name": "Bunga Papan Kertas",
+    "items": [
+      {
+        "slide": 2,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-002-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-002-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "- Bahan CartonArt. - Bunga Kertas. - Ukuran PapanA3. - Bisa Custom Warna. - Tinggi total 1,5 M. - Desain bisa "
+      },
+      {
+        "slide": 3,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-003-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-003-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Artificial Premium. - Bahan cartoon Art ukuranA3. - Kaki Besi Tinggi total 150 cm. - Desai"
+      },
+      {
+        "slide": 5,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-005-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-005-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Artificial Premium. - Bahan cartoon Art ukuranA3. - Kaki Besi Tinggi total 150 cm. - Desai"
+      },
+      {
+        "slide": 7,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-007-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-007-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Artificial Premium. - Bahan cartoon Art ukuranA3. - Kaki Besi Tinggi total 150 cm. - Desai"
+      },
+      {
+        "slide": 8,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-008-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-008-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bunga Artificial Premium. - Bahan cartoon Art ukuranA3. - Kaki Besi Tinggi total 150 cm. - Desai"
+      },
+      {
+        "slide": 9,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-009-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-009-foto-1.jpg",
+        "price": "IDR 390,000",
+        "ket": "IDR 390,000 - Bahan CartonArt. - Bunga Kertas. - Ukuran PapanA3. - Bisa Custom Warna. - Tinggi total 1,5 M. - "
+      },
+      {
+        "slide": 10,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-010-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-010-foto-1.jpg",
+        "price": "IDR 590,000",
+        "ket": "- Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Tinggi total 1,5 M. - Desain bisa dari kami / pemesan,"
+      },
+      {
+        "slide": 12,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-012-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-012-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "- Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Diameter 60 Cm. - Tinggi total 1,5 M. - Desain bisa da"
+      },
+      {
+        "slide": 13,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-013-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-013-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "- Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Diameter 100 Cm. - Tinggi total 1,5 M. - Desain bisa d"
+      },
+      {
+        "slide": 14,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-014-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-014-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "IDR 599,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Diameter 60 Cm. - Tinggi total 1,5 M. - De"
+      },
+      {
+        "slide": 15,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-015-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-015-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "IDR 599,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Diameter 60 Cm. - Tinggi total 1,5 M. - De"
+      },
+      {
+        "slide": 16,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-016-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-016-foto-1.jpg",
+        "price": "IDR 599,000",
+        "ket": "IDR 599,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Diameter 60 Cm. - Tinggi total 1,5 M. - De"
+      },
+      {
+        "slide": 17,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-017-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-017-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "- Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 100 Cm. - Tinggi total 1,5 M. - Desa"
+      },
+      {
+        "slide": 18,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-018-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-018-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 100 Cm. - Tinggi total 1"
+      },
+      {
+        "slide": 19,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-019-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-019-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 80 Cm. - Tinggi total 1,"
+      },
+      {
+        "slide": 20,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-020-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-020-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 80 Cm. - Tinggi total 1,"
+      },
+      {
+        "slide": 22,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-022-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-022-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 80 Cm. - Tinggi total 1,"
+      },
+      {
+        "slide": 24,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-024-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-024-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 80 Cm. - Tinggi total 1,"
+      },
+      {
+        "slide": 25,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-025-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-025-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 80 Cm. - Tinggi total 1,"
+      },
+      {
+        "slide": 27,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-027-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-027-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 100 Cm. - Tinggi total 1"
+      },
+      {
+        "slide": 28,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-028-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-028-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 100 Cm. - Tinggi total 1"
+      },
+      {
+        "slide": 29,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-029-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-029-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "IDR 650,000 - Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Ukuran Papan 60 x 80 Cm. - Tinggi total 1,"
+      },
+      {
+        "slide": 34,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-034-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-034-foto-1.jpg",
+        "price": "IDR 650,000",
+        "ket": "- Ukuran diameter 100 cm. - Bisa custom warna. - Papan Boleh didesign sendiri oleh pemesan. - Kalau di design "
+      },
+      {
+        "slide": 35,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-035-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-035-foto-1.jpg",
+        "price": "IDR 750,000",
+        "ket": "- Bahan Printing Flexy. - Mix Bunga Kertas & Bunga Kering. - Bisa Custom. - Free Design. - Konsultasikan tema "
+      },
+      {
+        "slide": 36,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-036-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-036-foto-1.jpg",
+        "price": "IDR 850,000",
+        "ket": "- Proses pre Order 1x24 jam. - Bunga papan kertas with balon - Bisa custom karakter. - Bahan Papan Styrofoam k"
+      },
+      {
+        "slide": 37,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-037-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-037-foto-1.jpg",
+        "price": "IDR 850,000",
+        "ket": "- Proses pre Order 1x24 jam. - Bunga papan kertas with balon - Bisa custom karakter. - Bahan Papan Styrofoam k"
+      },
+      {
+        "slide": 38,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-038-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-038-foto-1.jpg",
+        "price": "IDR 990,000",
+        "ket": "- Bahan Printing Flexy. - Diameter 100 Cm. - Tinggi 1,5 M. - Mix Bunga Kertas & Bunga Kering. - Harga belum te"
+      },
+      {
+        "slide": 39,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-039-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-039-foto-1.jpg",
+        "price": "IDR 990,000",
+        "ket": "IDR 990,000 - Bahan Printing Flexy. - Diameter 100 Cm. - Tinggi 1,5 M. - Mix Bunga Kertas & Bunga Kering. - Ha"
+      },
+      {
+        "slide": 40,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-040-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-040-foto-1.jpg",
+        "price": "IDR 990,000",
+        "ket": "- Bahan Printing Flexy. - Mix Bunga Kertas. - Harga belum termasuk ongkir. - Bisa Custom. - Free design - Kons"
+      },
+      {
+        "slide": 41,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-041-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-041-foto-1.jpg",
+        "price": "IDR 990,000",
+        "ket": "- Bahan Printing Flexy uk 100 x 80 Cm. - Mix Bunga Kertas & Bunga Kering. - Bisa Custom. - Free Design. - Kons"
+      },
+      {
+        "slide": 42,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-042-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-042-foto-1.jpg",
+        "price": "IDR 1,500,000",
+        "ket": "- Bahan Printing Flexy uk 140 x 170-180 Cm. - Mix Bunga Kertas & Bunga Kering. - Bisa Custom. - Free Design. -"
+      },
+      {
+        "slide": 43,
+        "kategori": "Bunga Papan Kertas",
+        "file": "hal-043-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-kertas/hal-043-foto-1.jpg",
+        "price": "IDR 1,500,000",
+        "ket": "- Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Uk Papan 150 x 120 cm - Kain Tulle sebagai juntaian. -"
       }
     ]
   }
