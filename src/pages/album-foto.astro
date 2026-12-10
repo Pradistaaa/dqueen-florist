@@ -1,5 +1,7 @@
 ---
 import { albumGroups } from "../data/albumFoto";
+const SUPABASE_URL = "https://yeqaerscfydfmnpkqhee.supabase.co";
+const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
 ---
 <!doctype html>
 <html lang="id">
@@ -28,7 +30,12 @@ import { albumGroups } from "../data/albumFoto";
     }
     .bar-row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
     .title-wrap h1 { font-family:"Cormorant Garamond",Georgia,serif; font-size:1.5rem; color:var(--gold2); }
-    .title-wrap p { font-size:.84rem; color:var(--mut); margin-top:2px; }
+    .title-wrap p { font-size:.84rem; color:var(--mut); margin-top:2px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .sync-badge {
+      font-size:.76rem; font-weight:600; padding:2px 9px; border-radius:999px;
+      background:rgba(22,163,74,.16); color:#86efac; border:1px solid rgba(22,163,74,.4);
+    }
+    .sync-badge.warn { background:rgba(217,119,6,.18); color:#fcd34d; border-color:rgba(217,119,6,.45); }
 
     .controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
     .search, .sel {
@@ -133,10 +140,14 @@ import { albumGroups } from "../data/albumFoto";
     <div class="bar-row">
       <div class="title-wrap">
         <h1>Album Foto Katalog — Pilih, Tandai Hapus &amp; Download</h1>
-        <p>Pilih katalog, tandai foto yang tidak cocok untuk dihapus, lalu kirim daftarnya ke WA.</p>
+        <p>
+          <span>Klik 🗑 Hapus dari HP atau laptop, otomatis sinkron.</span>
+          <span id="syncBadge" class="sync-badge warn">⏳ Menghubungkan cloud...</span>
+        </p>
       </div>
       <div class="controls">
-        <button id="btnCopyDeleted" class="btn btn-red" type="button">📤 Copy Daftar Hapus ke WA (0)</button>
+        <button id="btnRefreshSync" class="btn btn-outline" type="button">↻ Refresh</button>
+        <button id="btnCopyDeleted" class="btn btn-red" type="button">📤 Daftar Hapus (0)</button>
         <button id="btnZip" class="btn" type="button">⬇ Download ZIP</button>
       </div>
     </div>
@@ -180,17 +191,19 @@ import { albumGroups } from "../data/albumFoto";
 
   <div id="toast" class="toast hidden"></div>
 
-  <script is:inline define:vars={{ groups: albumGroups }}>
+  <script is:inline define:vars={{ groups: albumGroups, SUPABASE_URL, SUPABASE_KEY }}>
     const STORAGE_KEY = 'dqueen_album_deleted_v2';
     const GROUP_MAP = Object.fromEntries(groups.map((g) => [g.slug, g]));
 
     let activeSlug = groups[0]?.slug || '';
     let deletedMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    let cloudReady = false;
 
     const galleryEl = document.getElementById('gallery');
     const markFilter = document.getElementById('markFilter');
     const searchBox = document.getElementById('searchBox');
     const btnCopyDeleted = document.getElementById('btnCopyDeleted');
+    const syncBadge = document.getElementById('syncBadge');
     const toastEl = document.getElementById('toast');
 
     const lb = document.getElementById('lightbox');
@@ -207,9 +220,60 @@ import { albumGroups } from "../data/albumFoto";
       showToast._t = setTimeout(() => toastEl.classList.add('hidden'), 2600);
     }
 
-    function saveMarks() {
+    async function fetchCloudMarks() {
+      try {
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/album_marks?select=slug,deleted_slides`, {
+          headers: {
+            apikey: SUPABASE_KEY,
+            Authorization: `Bearer ${SUPABASE_KEY}`
+          }
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const rows = await res.json();
+        const nextMap = {};
+        for (const r of rows) {
+          nextMap[r.slug] = Array.isArray(r.deleted_slides) ? r.deleted_slides : [];
+        }
+        deletedMap = { ...deletedMap, ...nextMap };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(deletedMap));
+        cloudReady = true;
+        syncBadge.textContent = '🟢 Tersinkron Cloud';
+        syncBadge.classList.remove('warn');
+        updateDeleteCounter();
+        renderGallery();
+      } catch (err) {
+        cloudReady = false;
+        syncBadge.textContent = '🟡 Tabel cloud belum siap (mode lokal)';
+        syncBadge.classList.add('warn');
+      }
+    }
+
+    async function pushCloudMark(slug, list) {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(deletedMap));
       updateDeleteCounter();
+      try {
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/album_marks?on_conflict=slug`, {
+          method: 'POST',
+          headers: {
+            apikey: SUPABASE_KEY,
+            Authorization: `Bearer ${SUPABASE_KEY}`,
+            'Content-Type': 'application/json',
+            Prefer: 'resolution=merge-duplicates'
+          },
+          body: JSON.stringify({
+            slug,
+            deleted_slides: list,
+            updated_at: new Date().toISOString()
+          })
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        cloudReady = true;
+        syncBadge.textContent = '🟢 Tersinkron Cloud';
+        syncBadge.classList.remove('warn');
+      } catch {
+        syncBadge.textContent = '🟡 Gagal sync ke cloud';
+        syncBadge.classList.add('warn');
+      }
     }
 
     function isMarked(slideNum) {
@@ -217,20 +281,20 @@ import { albumGroups } from "../data/albumFoto";
     }
 
     function toggleMark(slideNum) {
-      const list = deletedMap[activeSlug] || [];
+      const list = [...(deletedMap[activeSlug] || [])];
       const idx = list.indexOf(slideNum);
       if (idx === -1) list.push(slideNum);
       else list.splice(idx, 1);
       list.sort((a, b) => a - b);
       deletedMap[activeSlug] = list;
-      saveMarks();
       renderGallery();
       if (lb.classList.contains('open')) syncLbMark();
+      pushCloudMark(activeSlug, list);
     }
 
     function updateDeleteCounter() {
       const count = (deletedMap[activeSlug] || []).length;
-      btnCopyDeleted.textContent = `📤 Copy Daftar Hapus ke WA (${count})`;
+      btnCopyDeleted.textContent = `📤 Daftar Hapus (${count})`;
     }
 
     function renderGallery() {
@@ -323,6 +387,9 @@ import { albumGroups } from "../data/albumFoto";
 
     markFilter.addEventListener('change', renderGallery);
     searchBox.addEventListener('input', renderGallery);
+    document.getElementById('btnRefreshSync').addEventListener('click', () => {
+      fetchCloudMarks().then(() => showToast('Sinkronisasi diperbarui!'));
+    });
 
     btnCopyDeleted.addEventListener('click', () => {
       const list = deletedMap[activeSlug] || [];
@@ -335,7 +402,7 @@ import { albumGroups } from "../data/albumFoto";
         `Total dihapus: ${list.length} foto`,
         `Halaman: ${list.join(', ')}`
       ].join('\n');
-      navigator.clipboard.writeText(msg).then(() => showToast('Daftar halaman yang dihapus disalin! Tinggal paste ke WA.'));
+      navigator.clipboard.writeText(msg).then(() => showToast('Daftar halaman yang dihapus disalin!'));
     });
 
     const btnZip = document.getElementById('btnZip');
@@ -374,6 +441,8 @@ import { albumGroups } from "../data/albumFoto";
 
     updateDeleteCounter();
     renderGallery();
+    fetchCloudMarks();
+    setInterval(fetchCloudMarks, 6000);
   </script>
 </body>
 </html>
