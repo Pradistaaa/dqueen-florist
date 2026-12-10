@@ -207,16 +207,20 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
         });
         if (!res.ok) throw new Error();
         const rows = await res.json();
-        const nextMap = {};
+        const nextMap = { ...marksMap };
         for (const r of rows) {
           nextMap[r.slug] = Array.isArray(r.deleted_slides) ? r.deleted_slides : [];
         }
-        marksMap = { ...marksMap, ...nextMap };
+        const changed = JSON.stringify(nextMap) !== JSON.stringify(marksMap);
+        marksMap = nextMap;
         localStorage.setItem(STORAGE_KEY, JSON.stringify(marksMap));
         syncDot.classList.add('ok');
         syncDot.title = 'Tersinkron Cloud';
-        updateFilterLabels();
-        renderGallery();
+        if (changed) {
+          updateFilterLabels();
+          syncCardStates();
+          if (lb.classList.contains('open')) syncLbBtns();
+        }
       } catch {
         syncDot.classList.remove('ok');
         syncDot.title = 'Mode Lokal';
@@ -251,7 +255,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       return 'none';
     }
 
-    function setState(slideNum, target) {
+    function toggleMark(slideNum, target) {
       let list = (marksMap[activeSlug] || []).filter((n) => n !== slideNum && n !== -slideNum);
       const cur = getState(slideNum);
       if (cur !== target) {
@@ -259,9 +263,41 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       }
       list.sort((a, b) => Math.abs(a) - Math.abs(b));
       marksMap[activeSlug] = list;
-      renderGallery();
+      syncCardStates();
       if (lb.classList.contains('open')) syncLbBtns();
       pushCloudMark(activeSlug, list);
+    }
+
+    function setState(slideNum, target) {
+      toggleMark(slideNum, target);
+    }
+
+    function syncCardStates() {
+      const mf = markFilter.value;
+      galleryEl.querySelectorAll('.card').forEach((card) => {
+        const slideNum = Number(card.dataset.slide);
+        const st = getState(slideNum);
+        const match =
+          mf === 'all' ||
+          (mf === 'deleted' && st === 'del') ||
+          (mf === 'replace' && st === 'rep') ||
+          (mf === 'keep' && st === 'none');
+        card.classList.toggle('is-del', st === 'del');
+        card.classList.toggle('is-rep', st === 'rep');
+        card.classList.toggle('hidden', !match);
+        const stampEl = card.querySelector('.stamp');
+        if (stampEl) stampEl.textContent = st === 'del' ? 'DIHAPUS' : st === 'rep' ? 'DIGANTI' : '';
+        const delBtn = card.querySelector('[data-del]');
+        if (delBtn) {
+          delBtn.textContent = st === 'del' ? 'Batal' : 'Hapus';
+          delBtn.classList.toggle('active', st === 'del');
+        }
+        const repBtn = card.querySelector('[data-rep]');
+        if (repBtn) {
+          repBtn.textContent = st === 'rep' ? 'Batal' : 'Ganti';
+          repBtn.classList.toggle('active', st === 'rep');
+        }
+      });
     }
 
     function updateFilterLabels() {
@@ -287,7 +323,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
         const stamp = st === 'del' ? 'DIHAPUS' : st === 'rep' ? 'DIGANTI' : '';
 
         return `
-          <article class="card ${cls} ${match ? '' : 'hidden'}">
+          <article class="card ${cls} ${match ? '' : 'hidden'}" data-slide="${item.slide}">
             <button class="thumb" type="button" data-open="${idx}">
               <img src="${item.src}" alt="Hal. ${item.slide}" loading="lazy" />
               <span class="hal">Hal. ${item.slide}</span>
@@ -366,7 +402,7 @@ const SUPABASE_KEY = "sb_publishable_0YV1EtRes-5gsGbM0S0vmg_lz_wbPNd";
       });
     });
 
-    markFilter.addEventListener('change', renderGallery);
+    markFilter.addEventListener('change', syncCardStates);
 
     const btnZip = document.getElementById('btnZip');
     btnZip.addEventListener('click', async () => {
