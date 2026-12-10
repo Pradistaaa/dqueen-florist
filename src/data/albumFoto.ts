@@ -1,4 +1,4 @@
-// Auto-generated dari katalog pita-motor-mobil.pdf (83 hal sekarang)
+// Auto-generated untuk halaman /album-foto
 export type AlbumItem = { slide: number; kategori: string; file: string; src: string; price: string; ket: string };
 
 export const albumPitaMobilSekarang: AlbumItem[] = [
@@ -665,5 +665,544 @@ export const albumPitaMobilSekarang: AlbumItem[] = [
     "src": "/album-foto/pita-motor-mobil/hal-083-foto-1.jpg",
     "price": "Rp 1.200.000",
     "ket": "Rp 1.200.000 - Bahan satin (termasuk jambul bahan satin, ukuran  menyesuaikan pita), dapat custom warna. - Pan"
+  }
+];
+
+export const albumBuketBunga: AlbumItem[] = [
+  {
+    "slide": 1,
+    "kategori": "Cover",
+    "file": "hal-001-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-001-foto-1.jpg",
+    "price": "",
+    "ket": ""
+  },
+  {
+    "slide": 2,
+    "kategori": "Buket < 100rb",
+    "file": "hal-002-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-002-foto-1.jpg",
+    "price": "",
+    "ket": "KOREA Harga Buket Mawar Model Korea Untuk pemesanan dalam jumlah berikut ini : 1 - 5 Buket : @150,000/pertangk"
+  },
+  {
+    "slide": 3,
+    "kategori": "Buket < 100rb",
+    "file": "hal-003-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-003-foto-1.jpg",
+    "price": "",
+    "ket": "Harga Buke t Mawar Model “Steam Buke t” Untuk pemesanan dalam jumlah be rikut ini : • 1 - 20 Mawar : @ 4 0,000"
+  },
+  {
+    "slide": 4,
+    "kategori": "Buket < 100rb",
+    "file": "hal-004-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-004-foto-1.jpg",
+    "price": "",
+    "ket": "Mawar Fresh ( Tanpa Kertas Buket) 1 - 5 Tangkai @ 25,000 /tangkai 6 - 30 Tangkai @ 20,000/tangkai 30 > @ 15.00"
+  },
+  {
+    "slide": 5,
+    "kategori": "Buket < 100rb",
+    "file": "hal-005-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-005-foto-1.jpg",
+    "price": "",
+    "ket": "Harga Buket Mawar Fresh Khusus.  Untuk pemesanan dalam jumlah  berikut ini : 5 Tangkai @ 250.000 10 Tangkai @ "
+  },
+  {
+    "slide": 6,
+    "kategori": "Buket < 100rb",
+    "file": "hal-006-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-006-foto-1.jpg",
+    "price": "",
+    "ket": "Harga Buket Mawar Khusus. Untuk pemesanan dalam jumlah berikut ini : 5 Tangkai @ 250.000 10 Tangkai @ 399.000."
+  },
+  {
+    "slide": 7,
+    "kategori": "Buket 100rb – 199rb",
+    "file": "hal-007-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-007-foto-1.jpg",
+    "price": "IDR 150,000",
+    "ket": "Bunga baby breath fresh. 1 pcs cokelar ferero. Free kartu ucapan ( ucapan tidak dapat direvisi ). Sudah includ"
+  },
+  {
+    "slide": 8,
+    "kategori": "Buket 100rb – 199rb",
+    "file": "hal-008-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-008-foto-1.jpg",
+    "price": "IDR 150,000",
+    "ket": "- Bunga Segar Garbera 3 tangkai. - Costum warna. - Free Kartu Ucapan. - Tentukan tanggal pengiriman yang sudah"
+  },
+  {
+    "slide": 9,
+    "kategori": "Buket 100rb – 199rb",
+    "file": "hal-009-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-009-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "IDR 199,000 - Bunga Fresh garbera mix matahari fresh 2 tangkai. - Proses 2-3 jam. - Free Kartu ucapan ( ucapan"
+  },
+  {
+    "slide": 10,
+    "kategori": "Buket 100rb – 199rb",
+    "file": "hal-010-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-010-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "IDR 250,000 - Bunga Fresh hortensia mix matahari fresh 1 tangkai. - Proses 2-3 jam. - Free Kartu ucapan ( ucap"
+  },
+  {
+    "slide": 11,
+    "kategori": "Buket 100rb – 199rb",
+    "file": "hal-011-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-011-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "IDR 199,000 - Bunga Fresh hortensia mix garbera mix aster - Proses 2-3 jam. - Free Kartu ucapan ( ucapan tidak"
+  },
+  {
+    "slide": 12,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-012-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-012-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "IDR 199,000 - Bunga Fresh pilihan. - Proses 1-2 jam. - Free Kartu ucapan. - Costum warna. - Sertakan juga nomo"
+  },
+  {
+    "slide": 13,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-013-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-013-foto-1.jpg",
+    "price": "IDR 100.000",
+    "ket": "IDR 100.000 Bunga Fresh Hortensia. Proses 1-2 jam. Free Kartu ucapan. Costum warna. Sertakan juga nomor hp pem"
+  },
+  {
+    "slide": 14,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-014-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-014-foto-1.jpg",
+    "price": "IDR 120.000",
+    "ket": "IDR 120.000 Bunga Fresh Hortensia mix garbera. Proses 1-2 jam. Free Kartu ucapan. Costum warna. Sertakan juga "
+  },
+  {
+    "slide": 15,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-015-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-015-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "IDR 199,000 - Bunga Segar Garbera 10 tangkai. - Banyak pilihan warna. - Warna wrapping tidak dijamin sama pers"
+  },
+  {
+    "slide": 16,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-016-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-016-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "IDR 199,000 - Bunga Segar - Costum warna. - Free Kartu Ucapan. - Penambahan baby breath 50k. - Siapkan kata-ka"
+  },
+  {
+    "slide": 17,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-017-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-017-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "IDR 199,000 - Bunga SegarAster. - Costum warna. - Free Kartu Ucapan. - Siapkan kata-kata ucapan. - Tentukan ta"
+  },
+  {
+    "slide": 18,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-018-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-018-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "IDR 250,000                                - Bunga Segar - Costum warna. - Boneka premium. - Boneka menyesuaik"
+  },
+  {
+    "slide": 19,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-019-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-019-foto-1.jpg",
+    "price": "IDR 350,000",
+    "ket": "IDR 350,000 - Bunga Segar matahari 3 tangkai mix gerbera - Costum warna. - Boneka premium ( boneka tidak selal"
+  },
+  {
+    "slide": 20,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-020-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-020-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "- Bunga Segar - Costum warna. - Free Kartu Ucapan. - Siapkan kata-kata ucapan. - Tentukan tanggal pengiriman y"
+  },
+  {
+    "slide": 21,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-021-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-021-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "IDR 250,000 - Bunga Fresh pilihan. - Proses 1-2 jam - Free Kartu ucapan - Sertakan juga nomor hp pemesan atau "
+  },
+  {
+    "slide": 22,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-022-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-022-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "IDR 250,000 - Bunga Fresh pilihan. - Proses 1-2 jam - Free Kartu ucapan - Sertakan juga nomor hp pemesan ataup"
+  },
+  {
+    "slide": 23,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-023-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-023-foto-1.jpg",
+    "price": "IDR 100.000",
+    "ket": "IDR 100.000 Bunga Fresh aster mix pikok. Costum warna. Free kartu ucapan ( Ucapan tidak dapat direvisi). Prose"
+  },
+  {
+    "slide": 24,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-024-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-024-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "IDR 250,000 - Bunga Fresh Garbera mix bunga segar lainnya. - Proses 1-2 jam. - Free Kartu ucapan. - Custom war"
+  },
+  {
+    "slide": 25,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-025-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-025-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "- Buket Fresh mawar 1 tangkai , krisan 1 tangkai,  garbera dan aster. ( Bunga tidak bisa sama persis  foto, ka"
+  },
+  {
+    "slide": 26,
+    "kategori": "Buket 250rb – 350rb",
+    "file": "hal-026-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-026-foto-1.jpg",
+    "price": "IDR 350,000",
+    "ket": "IDR 350,000 Buket Fresh aster mix lili 1 tangkai (kalau  mekar semua 2 bunga). Costum warna. Free kartu ucapan"
+  },
+  {
+    "slide": 27,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-027-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-027-foto-1.jpg",
+    "price": "IDR 350,000",
+    "ket": "IDR 350,000 - Bunga Fresh 5 Tangkai matahari ( Tidak selalu ready, tanyakan dahulu  ke admin) - Pemesanan H-1 "
+  },
+  {
+    "slide": 28,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-028-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-028-foto-1.jpg",
+    "price": "IDR 350,000",
+    "ket": "IDR 350,000 Bunga Fresh 2 tangkai matahari  mix 2 tangkai  mawar mix garbera Pemesanan H-1. Proses 2-3 jam. Fr"
+  },
+  {
+    "slide": 29,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-029-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-029-foto-1.jpg",
+    "price": "IDR 200,000",
+    "ket": "IDR 200,000 - Bunga Lili Fresh 1 tangkai. ( Biasanya dalam 1 tangkai biasanya mekar 2  bunga ) - Proses 1-2 ja"
+  },
+  {
+    "slide": 30,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-030-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-030-foto-1.jpg",
+    "price": "IDR 350,000",
+    "ket": "IDR 350,000 - Bunga Aster mix Lili 1 tangkai ( Biasanya dalam  1 tangkai mekar 2, tergantung kondisi). - Prose"
+  },
+  {
+    "slide": 31,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-031-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-031-foto-1.jpg",
+    "price": "IDR 350,000",
+    "ket": "IDR 350,000 - Bunga Lili Fresh 2 tangkai. ( Biasanya dalam 1 tangkai biasanya mekar 4 bunga ) - Proses 1-2 jam"
+  },
+  {
+    "slide": 32,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-032-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-032-foto-1.jpg",
+    "price": "IDR 450,000",
+    "ket": "IDR 450,000 - Bunga Lili Fresh 3 tangkai. ( Biasanya dalam 1 tangkai biasanya mekar 6 bunga ) - Proses 1-2 jam"
+  },
+  {
+    "slide": 33,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-033-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-033-foto-1.jpg",
+    "price": "IDR 390,000",
+    "ket": "IDR 390,000 - Bunga Fresh Matahari 5 tangkai mix bunga  lainnya. - Costum warna. - Ketahana 1-2 hari. - Free k"
+  },
+  {
+    "slide": 34,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-034-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-034-foto-1.jpg",
+    "price": "IDR 199,000",
+    "ket": "- Bunga Segar Garbera 5 tangkai. - Costum warna. - Free Kartu Ucapan. - Siapkan kata-kata ucapan. - Tentukan t"
+  },
+  {
+    "slide": 35,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-035-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-035-foto-1.jpg",
+    "price": "IDR 250,000",
+    "ket": "IDR 250,000 - Bunga Segar mawar 3 tangkai mix bunga lainnya. - Costum warna. - Free Kartu Ucapan. - Penambahan"
+  },
+  {
+    "slide": 36,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-036-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-036-foto-1.jpg",
+    "price": "IDR 450,000",
+    "ket": "IDR 450,000 ₋ Bunga Fresh mawar 2 tangkai mix gompi mix  matahari ( Bunga tidak bisa sama persis seperti difot"
+  },
+  {
+    "slide": 37,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-037-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-037-foto-1.jpg",
+    "price": "IDR 450,000",
+    "ket": "IDR 450,000 - Isi Bunga mawar 5 tangkai di mix bunga   premium lainya - Jika,ada Penambahan mawar harga 25k   "
+  },
+  {
+    "slide": 38,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-038-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-038-foto-1.jpg",
+    "price": "IDR 450,000",
+    "ket": "- Isi Bunga Segar Mawar 5 tangkai - Jika,ada Penambahan mawar harga 25k   pertangkai. - Selanjutnya variasi de"
+  },
+  {
+    "slide": 39,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-039-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-039-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Bunga Segar Mawar 10 tangkai - Jika,ada Penambahan mawar harga 25k   pertangkai. - Selanjutnya v"
+  },
+  {
+    "slide": 40,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-040-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-040-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Isi Bunga Segar Mawar 10 tangkai - Jika,ada Penambahan mawar harga 25k   pertangkai. - Selanjutn"
+  },
+  {
+    "slide": 41,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-041-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-041-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Bunga Segar  mawar 10 tangkai - Costum warna. - Free Kartu Ucapan ( ucapan tidak dapat direvisi "
+  },
+  {
+    "slide": 42,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-042-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-042-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Isi Bunga Segar Mawar 10 tangkai - Jika,ada Penambahan mawar harga 25k pertangkai. - Selanjutnya"
+  },
+  {
+    "slide": 43,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-043-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-043-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Isi Bunga Segar Mawar 10 tangkai. - Jika,ada Penambahan mawar harga 25k   pertangkai. - Selanjut"
+  },
+  {
+    "slide": 44,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-044-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-044-foto-1.jpg",
+    "price": "IDR 750,000",
+    "ket": "IDR 750,000 - Isi cokelat ferero 24 pcs. - Free boneka  - Jika,ada Penambahan mawar harga 25k   pertangkai. - "
+  },
+  {
+    "slide": 45,
+    "kategori": "Buket 450rb – 550rb",
+    "file": "hal-045-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-045-foto-1.jpg",
+    "price": "IDR 599,000",
+    "ket": "IDR 599,000 - Balon Premium. - Bunga Artificial. - Free Kartu Ucapan ( Ucapan tidak dapat  direvisi ). - Ketah"
+  },
+  {
+    "slide": 46,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-046-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-046-foto-1.jpg",
+    "price": "IDR5",
+    "ket": "IDR5 90,000 • -Isi Bunga Fresh Mawar 10 tangkai mix  Carnation. • -Harga belum termasuk ongkir. • -Bisa custom"
+  },
+  {
+    "slide": 47,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-047-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-047-foto-1.jpg",
+    "price": "IDR 599,000",
+    "ket": "IDR 599,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika,ada Penambahan mawar harga 25k   pertangkai. - Selanjut"
+  },
+  {
+    "slide": 48,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-048-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-048-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Isi Bunga Segar Mawar 10 tangkai. - Jika,ada Penambahan mawar harga 25k   pertangkai. - Selanjut"
+  },
+  {
+    "slide": 49,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-049-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-049-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 i - Isi Bunga Segar Mawar 10 tangkai. - Jika,ada Penambahan mawar harga 25k pertangkai - Selanjutn"
+  },
+  {
+    "slide": 50,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-050-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-050-foto-1.jpg",
+    "price": "IDR 500,000",
+    "ket": "IDR 500,000 - Isi Bunga Segar Mawar 10 tangkai. - Jika, ada Penambahan mawar harga  25k  pertangkai. - Selanju"
+  },
+  {
+    "slide": 51,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-051-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-051-foto-1.jpg",
+    "price": "IDR 599,000",
+    "ket": "IDR 599,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k pertangkai. - Selanjutn"
+  },
+  {
+    "slide": 52,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-052-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-052-foto-1.jpg",
+    "price": "IDR 599,000",
+    "ket": "IDR 599,000 - Isi Bunga Segar Mawar 10 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangkai. - Balon b"
+  },
+  {
+    "slide": 53,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-053-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-053-foto-1.jpg",
+    "price": "IDR 599,000",
+    "ket": "IDR 599,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k pertangkai. - Selanjutn"
+  },
+  {
+    "slide": 54,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-054-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-054-foto-1.jpg",
+    "price": "IDR 599,000",
+    "ket": "IDR 599,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangkai. - Selanju"
+  },
+  {
+    "slide": 55,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-055-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-055-foto-1.jpg",
+    "price": "IDR 600,000",
+    "ket": "IDR 600,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangkai. - Selanju"
+  },
+  {
+    "slide": 56,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-056-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-056-foto-1.jpg",
+    "price": "IDR 750,000",
+    "ket": "IDR 750,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangkai. - Selanju"
+  },
+  {
+    "slide": 57,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-057-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-057-foto-1.jpg",
+    "price": "IDR 650,000",
+    "ket": "IDR 650,000 - Isi Bunga Segar Mawar 10 tangkai mix  matahari fresh 5 tangkai. - Carnation 5 tangkai. - Jika, a"
+  },
+  {
+    "slide": 58,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-058-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-058-foto-1.jpg",
+    "price": "IDR 1.000,000",
+    "ket": "IDR 1.000,000 - Isi Bunga Segar Mawar 20 tangkai. - Isi bunga lili 2 tangkai - Jika, ada Penambahan mawar harg"
+  },
+  {
+    "slide": 59,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-059-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-059-foto-1.jpg",
+    "price": "IDR 550,000",
+    "ket": "IDR 550,000 GRADUATION - Isi Bunga Segar Mawar 10 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangkai"
+  },
+  {
+    "slide": 60,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-060-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-060-foto-1.jpg",
+    "price": "IDR 650,000",
+    "ket": "IDR 650,000   GRADUATION - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangk"
+  },
+  {
+    "slide": 61,
+    "kategori": "Buket 599rb – 750rb",
+    "file": "hal-061-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-061-foto-1.jpg",
+    "price": "IDR 690,000",
+    "ket": "IDR 690,000   GRADUATION - Isi Bunga Segar aster mix lili 2 tangkai ( Kalau   mekar 4 bunga ) - Jika, ada Pena"
+  },
+  {
+    "slide": 62,
+    "kategori": "Buket 750rb – 1jt+",
+    "file": "hal-062-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-062-foto-1.jpg",
+    "price": "IDR 650,000",
+    "ket": "IDR 650,000 - Isi Bunga Segar Mawar 20 tangkai. - Jika, ada Penambahan mawar harga 25k pertangkai. - Selanjutn"
+  },
+  {
+    "slide": 63,
+    "kategori": "Buket 750rb – 1jt+",
+    "file": "hal-063-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-063-foto-1.jpg",
+    "price": "IDR 650,000",
+    "ket": "- Mawar 10tangkai - 1 Pcs boneka Graduation - Cokelat Ferraro 8 P c s   - Jika, ada Penambahan mawar harga 25k"
+  },
+  {
+    "slide": 64,
+    "kategori": "Buket 750rb – 1jt+",
+    "file": "hal-064-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-064-foto-1.jpg",
+    "price": "IDR 1.200,000",
+    "ket": "IDR 1.200,000   GRADUATION - Isi Bunga Segar Mawar 40 tangkai. - Jika, ada Penambahan mawar harga 25k   pertan"
+  },
+  {
+    "slide": 65,
+    "kategori": "Buket 750rb – 1jt+",
+    "file": "hal-065-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-065-foto-1.jpg",
+    "price": "IDR 1,999,000",
+    "ket": "- Isi Bunga Segar Mawar 60 tangkai. - Jika, ada Penambahan mawar harga 25k   pertangkai. - Selanjutnya variasi"
+  },
+  {
+    "slide": 66,
+    "kategori": "Buket 750rb – 1jt+",
+    "file": "hal-066-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-066-foto-1.jpg",
+    "price": "IDR 1.500,000",
+    "ket": "IDR 1.500,000 - Isi Bunga Segar lili 3 (kalau mekar semua 6 bunga). - Isi Bunga mawar 20 tangkai. - Jika, ada "
+  },
+  {
+    "slide": 67,
+    "kategori": "Buket 750rb – 1jt+",
+    "file": "hal-067-foto-1.jpg",
+    "src": "/album-foto/buket-bunga/hal-067-foto-1.jpg",
+    "price": "IDR 1.500.000",
+    "ket": "IDR 1.500.000 - Isi Bunga mawar Segar mawar 15 tangkai - 1 tangkai anggrek fresh - 5 tangkai lili fresh - Jika"
   }
 ];
