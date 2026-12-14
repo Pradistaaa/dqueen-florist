@@ -51,7 +51,7 @@ export const grupBaru: Grup[] = [
       pdf("new-born-gift", "New Born Gift", { hal: 30, upd: "28 Nov 2026", v: "20261128" }),
       pdf("rangkaian-anggrek", "Rangkaian Anggrek", { hal: 15 }),
       pdf("hampers-buah", "Hampers Buah", { hal: 35 }),
-      pdf("bunga-papan-mini", "Bunga Papan Mini", { hal: 19, upd: "3 Des 2026", v: "20261203" }),
+      pdf("bunga-papan-mini", "Bunga Papan Mini", { hal: 20, upd: "14 Des 2026", v: "20261214" }),
       pdf("bunga-papan-kertas", "Bunga Papan Kertas", { hal: 43 }),
       pdf("hari-raya", "Hari Raya", { hal: 54 }),
       pdf("bunga-papan-banner", "Bunga Papan Banner", { hal: 16 }),
@@ -67,7 +67,7 @@ export const grupBaru: Grup[] = [
           { setelah: 5, judul: "Corsage & Bunga Pengantin" },
         ],
       }),
-      pdf("rupa-rupa", "Rupa-Rupa", { hal: 35 }),
+      pdf("rupa-rupa", "Rupa-Rupa", { hal: 36, upd: "14 Des 2026", v: "20261214" }),
     ],
   },
 ];
