@@ -24,9 +24,17 @@ export type Katalog = {
 
 export const katalog: Katalog[] = [
   {
-    slug: "bunga-box", nama: "Bunga Box", hal: 77, upd: "10 Des 2026", v: "20261210", harga: "Mulai Rp150.000",
+    slug: "bunga-box", nama: "Bunga Box", hal: 79, upd: "15 Des 2026", v: "20261215", harga: "Mulai Rp150.000",
     desc: "Rangkaian bunga segar dalam box, tinggi sekitar 40–50 cm. Warna bisa custom, gratis kartu ucapan.",
-    file: "bunga-box.pdf"
+    file: "bunga-box.pdf",
+    batas: [
+      { setelah: 1, judul: "Bunga Segar Mix" },
+      { setelah: 21, judul: "Bunga Box + Balon" },
+      { setelah: 43, judul: "Bunga Matahari" },
+      { setelah: 46, judul: "Bunga Sedap Malam" },
+      { setelah: 50, judul: "Bunga Mawar" },
+      { setelah: 73, judul: "Bunga Lili" },
+    ]
   },
   {
     slug: "pita-peresmian", nama: "Pita Peresmian", hal: 85, upd: "14 Des 2026", v: "20261214", harga: "Mulai Rp60.000",
