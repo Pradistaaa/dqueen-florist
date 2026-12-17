@@ -57,7 +57,16 @@ export const grupBaru: Grup[] = [
       pdf("bunga-papan-banner", "Bunga Papan Banner", { hal: 16 }),
       pdf("papan-backdrop", "Papan Backdrop", { hal: 22, upd: "1 Des 2026", v: "20261201" }),
       pdf("balon-gate", "Balon Gate", { hal: 8 }),
-      pdf("kusudama", "Kusudama", { hal: 15 }),
+      pdf("kusudama", "Kusudama", {
+        hal: 6,
+        upd: "17 Des 2026",
+        v: "20261217",
+        batas: [
+          { setelah: 1, judul: "Kain Satin Premium" },
+          { setelah: 3, judul: "Pinata Kusudama" },
+          { setelah: 5, judul: "Bahan Cetakan Flexy" },
+        ],
+      }),
       pdf("bunga-wedding", "Bunga Wedding", {
         hal: 8,
         upd: "1 Des 2026",
