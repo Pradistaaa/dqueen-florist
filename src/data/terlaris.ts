@@ -6,8 +6,13 @@
 import type { Katalog } from "./katalog";
 
 export const terlarisHarian: Katalog[] = [
-  { slug: "paket-peresmian", nama: "Paket Peresmian", hal: 38, upd: "14 Des 2026", v: "20261214", harga: "Mulai Rp350.000",
-    desc: "", file: "paket-peresmian.pdf" },
+  { slug: "paket-peresmian", nama: "Paket Peresmian", hal: 39, upd: "17 Des 2026", v: "20261217", harga: "Mulai Rp350.000",
+    desc: "", file: "paket-peresmian.pdf",
+    batas: [{ setelah: 2, judul: "Paket Balon Tower & Gate" },
+            { setelah: 6, judul: "Paket Standing Flowers & Balon" },
+            { setelah: 14, judul: "Pita Khusus & Perlengkapan" },
+            { setelah: 20, judul: "Paket Standing Lainnya" },
+            { setelah: 35, judul: "Kain Penutup, Barrier & Tirai" }] },
   { slug: "standing-flowers", nama: "Standing Flowers", hal: 83, upd: "4 Des 2026", v: "20261204", harga: "Mulai Rp499.000",
     desc: "", file: "standing-flowers.pdf" },
   { slug: "simbolis", nama: "Simbolis", hal: 26, upd: "7 Des 2026", v: "20261207", harga: "Mulai Rp100.000",
