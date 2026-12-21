@@ -6,7 +6,7 @@
 import type { Katalog } from "./katalog";
 
 export const terlarisHarian: Katalog[] = [
-  { slug: "paket-peresmian", nama: "Paket Peresmian", hal: 38, upd: "19 Des 2026", v: "20261219", harga: "Mulai Rp350.000",
+  { slug: "paket-peresmian", nama: "Paket Peresmian", hal: 38, upd: "21 Des 2026", v: "20261221", harga: "Mulai Rp350.000",
     desc: "", file: "paket-peresmian.pdf",
     batas: [{ setelah: 1, judul: "Standing Bunga Segar" },
             { setelah: 9, judul: "Paket Balon & Standing Balon" },
