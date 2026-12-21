@@ -37,17 +37,19 @@ export const katalog: Katalog[] = [
     ]
   },
   {
-    slug: "pita-peresmian", nama: "Pita Peresmian", hal: 85, upd: "14 Des 2026", v: "20261214", harga: "Mulai Rp60.000",
+    slug: "pita-peresmian", nama: "Pita Peresmian", hal: 87, upd: "21 Des 2026", v: "20261221", harga: "Mulai Rp60.000",
     desc: "Pompom dan jambul untuk gunting pita peresmian, lengkap dengan pita hias, gunting, dan tali satin. Diameter dan warna bisa custom.",
     file: "pita-peresmian.pdf",
-    batas: [{ setelah: 14, judul: "Model B" },
-    { setelah: 24, judul: "Model B" },
-    { setelah: 35, judul: "Model B" },
-    { setelah: 51, judul: "Model B" },
-    { setelah: 54, judul: "Model B" },
-    { setelah: 67, judul: "Model B" },
-    { setelah: 70, judul: "Model B" },
-    { setelah: 75, judul: "Model B" },]
+    batas: [
+      { setelah: 1, judul: "Bahan Spon" },
+      { setelah: 14, judul: "Hoki Plus & Variasi" },
+      { setelah: 24, judul: "Model Spon Khusus" },
+      { setelah: 35, judul: "Pita Satin & Grosgrain" },
+      { setelah: 54, judul: "Kain Satin & Pita Jepang" },
+      { setelah: 70, judul: "Bahan Kain Tulle" },
+      { setelah: 75, judul: "Kain Peresmian & Tambahan" },
+      { setelah: 83, judul: "Pita Hias Tanpa Gunting" },
+    ]
   },
   {
     slug: "bunga-papan-akrilik", nama: "Bunga Papan Akrilik", hal: 30, upd: "8 Des 2026", v: "20261208", harga: "Mulai Rp550.000",
