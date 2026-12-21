@@ -79,11 +79,16 @@ export const katalog: Katalog[] = [
     ]
   },
   {
-    slug: "pita-dekorasi", nama: "Pita Dekorasi", hal: 31, upd: "1 Des 2026", v: "20261201", harga: "Mulai Rp45.000",
+    slug: "pita-dekorasi", nama: "Pita Dekorasi", hal: 32, upd: "21 Des 2026", v: "20261221", harga: "Mulai Rp45.000",
     desc: "Pita dan jambul besar dari spon dan satin untuk dekorasi mobil, panggung, dan hadiah besar.",
     file: "pita-dekorasi.pdf",
-    batas: [{ setelah: 13, judul: "Model " },
-    { setelah: 23, judul: "Model B" },]
+    batas: [
+      { setelah: 1, judul: "Bahan Spon" },
+      { setelah: 8, judul: "Bahan Kain Satin" },
+      { setelah: 21, judul: "Bahan Bludru" },
+      { setelah: 23, judul: "Bahan Foam Eva" },
+      { setelah: 31, judul: "Penambahan Juntaian" },
+    ]
   },
 ];
 
