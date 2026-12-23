@@ -19,7 +19,7 @@ export const terlarisHarian: Katalog[] = [
     desc: "", file: "simbolis.pdf",
     batas: [{ setelah: 6, judul: "Model " }, 
             { setelah: 14, judul: "Model B" },]},
-  { slug: "pita-motor-mobil", nama: "Pita Motor / Mobil", hal: 88, upd: "21 Des 2026", v: "20261221", harga: "Mulai Rp35.000",
+  { slug: "pita-motor-mobil", nama: "Pita Motor / Mobil", hal: 88, upd: "23 Des 2026", v: "20261223", harga: "Mulai Rp35.000",
     desc: "", file: "pita-motor-mobil.pdf",
     batas: [{ setelah: 1, judul: "Pita Motor & Sepeda" },
             { setelah: 16, judul: "Pita Mobil Bahan Spon" },
