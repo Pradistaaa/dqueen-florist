@@ -6142,5 +6142,339 @@ export const albumGroups: AlbumGroup[] = [
         "ket": "- Cetakan Flexy. - Bunga Kertas. - Bisa Custom Warna. - Uk Papan 150 x 120 cm - Kain Tulle sebagai juntaian. -"
       }
     ]
+  },
+  {
+    "slug": "bunga-papan-biasa",
+    "name": "Bunga Papan Biasa (Lama)",
+    "items": [
+      {
+        "slide": 1,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-001-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-001-foto-1.jpg",
+        "price": "",
+        "ket": ""
+      },
+      {
+        "slide": 2,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-002-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-002-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "Pl. HiLil fROl~N INDON~Sli IDR 500,000 IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 3,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-003-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-003-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "K41ZA T!KNIK IDR 500,000 Uk 200 x 130 IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 4,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-004-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-004-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 4,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-004-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-004-foto-2.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 5,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-005-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-005-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 5,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-005-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-005-foto-2.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 6,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-006-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-006-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 6,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-006-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-006-foto-2.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 7,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-007-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-007-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130 Cd 2812Cd 2811"
+      },
+      {
+        "slide": 7,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-007-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-007-foto-2.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130 Cd 2812Cd 2811"
+      },
+      {
+        "slide": 8,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-008-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-008-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "SA IDR 500,000 Uk 200 x 130 IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 9,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-009-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-009-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 9,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-009-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-009-foto-2.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 10,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-010-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-010-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 11,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-011-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-011-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 12,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-012-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-012-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 13,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-013-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-013-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 14,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-014-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-014-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 15,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-015-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-015-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "IDR 500,000 Uk 200 x 130"
+      },
+      {
+        "slide": 16,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-016-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-016-foto-1.jpg",
+        "price": "Rp 500.000",
+        "ket": "~~ WON FIRAHCE SUNBAGSE~ IDR 500,000 Uk 200 x 130 -"
+      },
+      {
+        "slide": 17,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-017-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-017-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "..---.. SILATUUHII KEBANGSIAN~ VOi POINT INDONESII..~ . IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 18,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-018-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-018-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 19,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-019-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-019-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 19,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-019-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-019-foto-2.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 20,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-020-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-020-foto-1.jpg",
+        "price": "Rp 70",
+        "ket": "EDY CHllDl\\l &IELUlRGl PALE I BAND IDR 70 IDR 700,000 200 x 150"
+      },
+      {
+        "slide": 21,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-021-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-021-foto-1.jpg",
+        "price": "Rp 70",
+        "ket": "EDY CHllDl\\l &IELUlRGl PALE I BAND IDR 70 IDR 800,000 Uk 200 x 130"
+      },
+      {
+        "slide": 22,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-022-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-022-foto-1.jpg",
+        "price": "Rp 70",
+        "ket": "EDY CHllDl\\l &IELUlRGl PALE I BAND IDR 70 IDR 800,000 Uk 200 x 130"
+      },
+      {
+        "slide": 23,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-023-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-023-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 23,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-023-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-023-foto-2.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 24,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-024-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-024-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 24,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-024-foto-2.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-024-foto-2.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 25,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-025-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-025-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 26,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-026-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-026-foto-1.jpg",
+        "price": "Rp 700.000",
+        "ket": "IDR 700,000 Uk 200 x 150"
+      },
+      {
+        "slide": 27,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-027-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-027-foto-1.jpg",
+        "price": "Rp 1.000.000",
+        "ket": "IDR 1,000,000 Uk 200 x 150"
+      },
+      {
+        "slide": 28,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-028-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-028-foto-1.jpg",
+        "price": "Rp 1.000.000",
+        "ket": "IDR 1,000,000 Uk 200 x 150"
+      },
+      {
+        "slide": 29,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-029-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-029-foto-1.jpg",
+        "price": "Rp 1.500.000",
+        "ket": "Ukuran 2x2 m IDR 1,500,000 Uk 200 x 200"
+      },
+      {
+        "slide": 30,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-030-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-030-foto-1.jpg",
+        "price": "Rp 1.500.000",
+        "ket": "IDR 1,500,000 Uk 200 x 200"
+      },
+      {
+        "slide": 31,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-031-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-031-foto-1.jpg",
+        "price": "Rp 1.500.000",
+        "ket": "IDR 1,500,000 Uk 200 x 200"
+      },
+      {
+        "slide": 32,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-032-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-032-foto-1.jpg",
+        "price": "Rp 1.500.000",
+        "ket": "IDR 1,500,000 Uk 200 x 200"
+      },
+      {
+        "slide": 33,
+        "kategori": "Bunga Papan Biasa (Lama)",
+        "file": "hal-033-foto-1.jpg",
+        "src": "/album-foto/bunga-papan-biasa/hal-033-foto-1.jpg",
+        "price": "Rp 2.000.000",
+        "ket": "IDR 2,000,000 Uk 200 x 200"
+      }
+    ]
   }
 ];
