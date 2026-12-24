@@ -13,7 +13,7 @@ export const terlarisHarian: Katalog[] = [
             { setelah: 22, judul: "Tiang Standing & Barrier" },
             { setelah: 28, judul: "Standing Artificial, Kain & Papan" },
             { setelah: 32, judul: "Pita Khusus & Perlengkapan" }] },
-  { slug: "standing-flowers", nama: "Standing Flowers", hal: 83, upd: "4 Des 2026", v: "20261204", harga: "Mulai Rp499.000",
+  { slug: "standing-flowers", nama: "Standing Flowers", hal: 83, upd: "24 Des 2026", v: "20261224", harga: "Mulai Rp499.000",
     desc: "", file: "standing-flowers.pdf" },
   { slug: "simbolis", nama: "Simbolis", hal: 26, upd: "7 Des 2026", v: "20261207", harga: "Mulai Rp100.000",
     desc: "", file: "simbolis.pdf",
