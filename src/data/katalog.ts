@@ -62,13 +62,14 @@ export const katalog: Katalog[] = [
     { setelah: 28, judul: "Model Khusus" }]
   },
   {
-    slug: "bunga-papan-biasa", nama: "Bunga Papan Biasa", hal: 25, upd: "24 Des 2026", v: "20261224b", harga: "Mulai Rp500.000",
+    slug: "bunga-papan-biasa", nama: "Bunga Papan Biasa", hal: 30, upd: "24 Des 2026", v: "20261224c", harga: "Mulai Rp500.000",
     desc: "Papan bunga ucapan ukuran besar, mulai 200 x 130 cm, untuk selamat, ulang tahun, dan duka cita.",
     file: "bunga-papan-biasa.pdf",
     batas: [
       { setelah: 1, judul: "Rp 500.000" },
       { setelah: 4, judul: "Rp 800.000" },
       { setelah: 18, judul: "Rp 1.000.000" },
+      { setelah: 25, judul: "Rp 1.500.000 – Rp 2.000.000" },
     ]
   },
   {
