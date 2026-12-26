@@ -74,17 +74,16 @@ export const katalog: Katalog[] = [
     ]
   },
   {
-    slug: "buket-bunga", nama: "Buket Bunga", hal: 51, upd: "11 Des 2026", v: "20261211", harga: "Mulai Rp100.000",
+    slug: "buket-bunga", nama: "Buket Bunga", hal: 70, upd: "26 Des 2026", v: "20261226", harga: "Mulai Rp99.000",
     desc: "Buket bunga segar, dari mawar sampai hortensia, cocok untuk anniversary dan ulang tahun. Gratis kartu ucapan.",
     file: "buket-bunga.pdf",
     batas: [
       { setelah: 1, judul: "Daftar Harga Khusus" },
-      { setelah: 6, judul: "100rb – 150rb" },
-      { setelah: 11, judul: "199rb – 250rb" },
-      { setelah: 24, judul: "350rb – 450rb" },
-      { setelah: 31, judul: "500rb – 599rb" },
-      { setelah: 40, judul: "650rb – 1jt" },
-      { setelah: 46, judul: "Graduation" },
+      { setelah: 6, judul: "99rb – 250rb" },
+      { setelah: 28, judul: "200rb – 450rb" },
+      { setelah: 41, judul: "500rb – 599rb" },
+      { setelah: 57, judul: "600rb – 1jt" },
+      { setelah: 61, judul: "Graduation" },
     ]
   },
   {
